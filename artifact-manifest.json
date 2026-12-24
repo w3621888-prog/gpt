@@ -1,0 +1,190 @@
+{
+  "manifest_version": "1.0",
+  "baseline_root": "/tmp/p4c-stage1-baseline",
+  "generated_by": "scripts/build_artifact_manifest.py",
+  "hash_scope_note": "Report and listed key evidence files only; isolated venv bootstrap files are not hashed in full.",
+  "report": {
+    "absolute_path": "/tmp/p4c-stage1-baseline/reports/P4-C-stage1-dependency-protocol-baseline.md",
+    "size_bytes": 47109,
+    "sha256": "d1b8d3e1702b5709eca69308f54b1965bed7a7ed765238a7ee8df9cda3c4e9d0"
+  },
+  "entries": [
+    {
+      "role": "final_report",
+      "absolute_path": "/tmp/p4c-stage1-baseline/reports/P4-C-stage1-dependency-protocol-baseline.md",
+      "relative_path": "reports/P4-C-stage1-dependency-protocol-baseline.md",
+      "purpose": "P4-C Stage1 dependency and protocol baseline integrated Markdown report",
+      "size_bytes": 47109,
+      "sha256": "d1b8d3e1702b5709eca69308f54b1965bed7a7ed765238a7ee8df9cda3c4e9d0"
+    },
+    {
+      "role": "evidence",
+      "absolute_path": "/tmp/p4c-stage1-baseline/evidence/formal-protection/formal-protection.json",
+      "relative_path": "evidence/formal-protection/formal-protection.json",
+      "purpose": "Formal project read-only protection raw result (baseline hashes, databases, venv, secrets, processes)",
+      "size_bytes": 78922,
+      "sha256": "4fbe6b1c2dd28fc676fbc365bd5fcea57fefdd9fbe9ace9ee1687c8eadceb11e"
+    },
+    {
+      "role": "evidence",
+      "absolute_path": "/tmp/p4c-stage1-baseline/evidence/formal-protection/formal-protection.md",
+      "relative_path": "evidence/formal-protection/formal-protection.md",
+      "purpose": "Protection conclusion human-readable version",
+      "size_bytes": 3736,
+      "sha256": "a888275cf6f95e70f618380f2104b473f51109dfeb143efd3bca1450f770e1b7"
+    },
+    {
+      "role": "evidence",
+      "absolute_path": "/tmp/p4c-stage1-baseline/metadata/dependency/env-inspection.json",
+      "relative_path": "metadata/dependency/env-inspection.json",
+      "purpose": "Python/pip/platform/pip cache and configuration record",
+      "size_bytes": 28368,
+      "sha256": "04e00c9b1faf2593f4a492cf2f5a2b5e6c70c3bc818ced9570dcb78eb0a73700"
+    },
+    {
+      "role": "evidence",
+      "absolute_path": "/tmp/p4c-stage1-baseline/metadata/dependency/venv-isolation-evidence.json",
+      "relative_path": "metadata/dependency/venv-isolation-evidence.json",
+      "purpose": "venv creation, isolation config, module preflight and import failure records",
+      "size_bytes": 4787,
+      "sha256": "25f6fd02267ee208b09025dfea69c52308553301b413a2b8b38aa7e941150453"
+    },
+    {
+      "role": "evidence",
+      "absolute_path": "/tmp/p4c-stage1-baseline/metadata/dependency/local-wheel-summary.json",
+      "relative_path": "metadata/dependency/local-wheel-summary.json",
+      "purpose": "Wheel/archive counts and key package wheel-missing status",
+      "size_bytes": 2288,
+      "sha256": "7d767f8b0d94a4d09ebeb5464d9b084b31ea78e5332ff86d53109001d1b4f5a9"
+    },
+    {
+      "role": "evidence",
+      "absolute_path": "/tmp/p4c-stage1-baseline/metadata/dependency/offline-install-attempt.json",
+      "relative_path": "metadata/dependency/offline-install-attempt.json",
+      "purpose": "Four offline install commands, env, exit codes, stderr and log paths",
+      "size_bytes": 7622,
+      "sha256": "24710fe5b2bf027c70320d3f6857d617c027538269f9bc2c01742543942bf89f"
+    },
+    {
+      "role": "evidence",
+      "absolute_path": "/tmp/p4c-stage1-baseline/metadata/dependency/dependency-metadata-audit.md",
+      "relative_path": "metadata/dependency/dependency-metadata-audit.md",
+      "purpose": "Candidate dist-info, dependency constraints, license and install status",
+      "size_bytes": 10391,
+      "sha256": "bcb173dcfec37e62a50cbb885ddc182826a851354889322a0be79cea7a9d1491"
+    },
+    {
+      "role": "evidence",
+      "absolute_path": "/tmp/p4c-stage1-baseline/metadata/dependency/formal-compatibility-comparison.json",
+      "relative_path": "metadata/dependency/formal-compatibility-comparison.json",
+      "purpose": "Formal venv vs candidate metadata version comparison, risk and evidence paths",
+      "size_bytes": 17125,
+      "sha256": "4f4f43de283ddca2598d1457e14dfb2f2e335ffdf921da638aae29e3a6e17e06"
+    },
+    {
+      "role": "evidence",
+      "absolute_path": "/tmp/p4c-stage1-baseline/packages/formal-vs-candidate-compatibility.md",
+      "relative_path": "packages/formal-vs-candidate-compatibility.md",
+      "purpose": "Compatibility comparison human-readable table",
+      "size_bytes": 3884,
+      "sha256": "25b922332d949e44b09683238d4ed63444793e6c1774ba1fd9a387d65368d523"
+    },
+    {
+      "role": "evidence",
+      "absolute_path": "/tmp/p4c-stage1-baseline/packages/wheel-hashes.txt",
+      "relative_path": "packages/wheel-hashes.txt",
+      "purpose": "Local physical wheel and non-wheel archive SHA-256, size, source",
+      "size_bytes": 1555,
+      "sha256": "0789887139e577e26995be819d85efa98f319b6d49efb535a1ab6e718f18f90e"
+    },
+    {
+      "role": "evidence",
+      "absolute_path": "/tmp/p4c-stage1-baseline/packages/requirements.in",
+      "relative_path": "packages/requirements.in",
+      "purpose": "Three candidate pins; explicitly not a frozen lockfile",
+      "size_bytes": 311,
+      "sha256": "25a62366dd50aa6389ef4f7898d539dcba4c68f3ffa41ff50064b35d346835c7"
+    },
+    {
+      "role": "evidence",
+      "absolute_path": "/tmp/p4c-stage1-baseline/packages/dependency-tree-partial.txt",
+      "relative_path": "packages/dependency-tree-partial.txt",
+      "purpose": "Metadata-derived partial dependency tree",
+      "size_bytes": 5880,
+      "sha256": "d5b45ceb31c79739907bad0ef6935736279db5cc530c39c33b6b0710a70ceff9"
+    },
+    {
+      "role": "evidence",
+      "absolute_path": "/tmp/p4c-stage1-baseline/packages/license-inventory-partial.md",
+      "relative_path": "packages/license-inventory-partial.md",
+      "purpose": "Metadata-level partial license inventory",
+      "size_bytes": 5434,
+      "sha256": "79d21d76f315ca9f8e1fe87cf3a02f3d943df2d9d07c3787916cdced8a7a8c6e"
+    },
+    {
+      "role": "evidence",
+      "absolute_path": "/tmp/p4c-stage1-baseline/packages/sbom-partial.json",
+      "relative_path": "packages/sbom-partial.json",
+      "purpose": "Verified bootstrap wheels and unverified metadata components (partial SBOM)",
+      "size_bytes": 14221,
+      "sha256": "a6bfef59aa2fd86a418843a15d96497bc5d5743b34ff9fb4ef7a90ad04d70fa3"
+    },
+    {
+      "role": "evidence",
+      "absolute_path": "/tmp/p4c-stage1-baseline/metadata/spec/spec-search-inventory.json",
+      "relative_path": "metadata/spec/spec-search-inventory.json",
+      "purpose": "Offline specification search scope, hit counts and candidates",
+      "size_bytes": 646271,
+      "sha256": "692457b5705f6ec8e431488a276956af876ce48e3e5e8486417fdce9dc5fb9fd"
+    },
+    {
+      "role": "evidence",
+      "absolute_path": "/tmp/p4c-stage1-baseline/metadata/spec/mcp-spec-sdk-matrix.md",
+      "relative_path": "metadata/spec/mcp-spec-sdk-matrix.md",
+      "purpose": "Twelve requirement static comparison rows and unverified reasons",
+      "size_bytes": 22402,
+      "sha256": "5d69c0ad4d95243e418876186317f9b9f9dc0cf7f859055a7a2cdaf3c1a9f669"
+    },
+    {
+      "role": "evidence",
+      "absolute_path": "/tmp/p4c-stage1-baseline/metadata/spec/sdk-static-behavior.json",
+      "relative_path": "metadata/spec/sdk-static-behavior.json",
+      "purpose": "Twenty static SDK source findings and non-runnable items",
+      "size_bytes": 244878,
+      "sha256": "ba23a523ed35effe65171290fc87bdb6917d360e9984bfa6fba99c391a1bb0f2"
+    },
+    {
+      "role": "evidence",
+      "absolute_path": "/tmp/p4c-stage1-baseline/tests/run_transport_precondition.py",
+      "relative_path": "tests/run_transport_precondition.py",
+      "purpose": "Precondition guard; installs nothing, stays offline, starts no service",
+      "size_bytes": 7108,
+      "sha256": "98d061f7e30240b5bddfeffc835fdf22aab435baa135c3cf6fdf8d56018cf974"
+    },
+    {
+      "role": "evidence",
+      "absolute_path": "/tmp/p4c-stage1-baseline/tests/transport-blocked-result.json",
+      "relative_path": "tests/transport-blocked-result.json",
+      "purpose": "Module preflight, blocked status, C1-C4/D1-D3 and error channel matrix",
+      "size_bytes": 11789,
+      "sha256": "4d3db2df2a87de1e5499c1150b5a389a9ecbde34c5624e1e60b7f28559430836"
+    },
+    {
+      "role": "evidence",
+      "absolute_path": "/tmp/p4c-stage1-baseline/tests/transport-blocked-result.md",
+      "relative_path": "tests/transport-blocked-result.md",
+      "purpose": "Blocked conclusion human-readable version",
+      "size_bytes": 1348,
+      "sha256": "8549627324190e05bb6cd6ffc2a3e32a6b51fe50523f77610c2801e589930c25"
+    },
+    {
+      "role": "evidence",
+      "absolute_path": "/tmp/p4c-stage1-baseline/reports/p4c-stage1-baseline-summary.txt",
+      "relative_path": "reports/p4c-stage1-baseline-summary.txt",
+      "purpose": "Prior baseline summary (environment, venv, install, versions, unverified items)",
+      "size_bytes": 6586,
+      "sha256": "bfcb73ec0ed88076555f633663d7950a6b2184c912350b377af5625c41d3b6a1"
+    }
+  ],
+  "missing_evidence_files": []
+}
