@@ -1,0 +1,286 @@
+{
+  "checked_at": "2026-12-24T22:08:37.031782+08:00",
+  "project_root": "/home/user/personal-cloud",
+  "baseline_dir": "/home/user/.doubao/agent_mode/workspace/p4c-acceptance-baseline",
+  "formal_source": {
+    "changed": [],
+    "missing": [],
+    "added": []
+  },
+  "formal_database": {
+    "files": {
+      "ai_center.db": {
+        "baseline": {
+          "size": 159744,
+          "sha256": "038a6bf1aca670f3af8609c58b38e07a98b9e10ee5c09b5b0ab7e62ce14cddc9"
+        },
+        "current": {
+          "size": 159744,
+          "sha256": "038a6bf1aca670f3af8609c58b38e07a98b9e10ee5c09b5b0ab7e62ce14cddc9"
+        },
+        "changed": false
+      },
+      "ai_center.db-wal": {
+        "baseline": {
+          "size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "current": {
+          "size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "changed": false
+      },
+      "ai_center.db-shm": {
+        "baseline": {
+          "size": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        "current": {
+          "size": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        "changed": false
+      },
+      "file_service.db": {
+        "baseline": {
+          "size": 32768,
+          "sha256": "b784238d5de6600895ba3e1800c4a37adde817543a62b650b6499362a23794fc"
+        },
+        "current": {
+          "size": 32768,
+          "sha256": "b784238d5de6600895ba3e1800c4a37adde817543a62b650b6499362a23794fc"
+        },
+        "changed": false
+      },
+      "file_service.db-wal": {
+        "baseline": {
+          "size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "current": {
+          "size": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "changed": false
+      },
+      "file_service.db-shm": {
+        "baseline": {
+          "size": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        "current": {
+          "size": 32768,
+          "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+        },
+        "changed": false
+      }
+    },
+    "schema": {
+      "ai_center.db_schema": {
+        "baseline": {
+          "tables": [
+            "agent_permissions",
+            "agent_runs",
+            "agents",
+            "audit_logs",
+            "models",
+            "providers",
+            "run_steps",
+            "schema_version"
+          ],
+          "row_counts": {
+            "agent_permissions": 0,
+            "agent_runs": 0,
+            "agents": 0,
+            "audit_logs": 0,
+            "models": 0,
+            "providers": 0,
+            "run_steps": 0,
+            "schema_version": 1
+          },
+          "schema_version": [
+            [
+              1,
+              "2026-12-24T08:06:23+00:00"
+            ]
+          ]
+        },
+        "current": {
+          "tables": [
+            "agent_permissions",
+            "agent_runs",
+            "agents",
+            "audit_logs",
+            "models",
+            "providers",
+            "run_steps",
+            "schema_version"
+          ],
+          "row_counts": {
+            "agent_permissions": 0,
+            "agent_runs": 0,
+            "agents": 0,
+            "audit_logs": 0,
+            "models": 0,
+            "providers": 0,
+            "run_steps": 0,
+            "schema_version": 1
+          },
+          "schema_version": [
+            [
+              1,
+              "2026-12-24T08:06:23+00:00"
+            ]
+          ]
+        },
+        "changed": false
+      },
+      "file_service.db_schema": {
+        "baseline": {
+          "tables": [
+            "audit_logs",
+            "files",
+            "folders",
+            "schema_version",
+            "sqlite_sequence"
+          ],
+          "row_counts": {
+            "audit_logs": 18,
+            "files": 0,
+            "folders": 0,
+            "schema_version": 1,
+            "sqlite_sequence": 1
+          },
+          "schema_version": [
+            [
+              1,
+              "2026-12-24T12:58:29+08:00"
+            ]
+          ]
+        },
+        "current": {
+          "tables": [
+            "audit_logs",
+            "files",
+            "folders",
+            "schema_version",
+            "sqlite_sequence"
+          ],
+          "row_counts": {
+            "audit_logs": 18,
+            "files": 0,
+            "folders": 0,
+            "schema_version": 1,
+            "sqlite_sequence": 1
+          },
+          "schema_version": [
+            [
+              1,
+              "2026-12-24T12:58:29+08:00"
+            ]
+          ]
+        },
+        "changed": false
+      }
+    }
+  },
+  "formal_venv": {
+    "baseline_packages": 21,
+    "current_packages": 21,
+    "removed": [],
+    "added": [],
+    "version_changed": [],
+    "note": "pip/setuptools/wheel installer self-entries excluded from drift comparison."
+  },
+  "formal_processes": {
+    "formal_service_processes": [],
+    "count": 0
+  },
+  "secrets": {
+    "ai_center_token.txt": {
+      "size": 44,
+      "mode": "0o600",
+      "mtime": "2026-12-24T15:55:10.317938+08:00",
+      "sha256": "c61f508673cb263285271e38e45bac9e3b9ac482fdfe33611a3a6e781b339d42",
+      "content_recorded": false
+    },
+    "api_token.txt": {
+      "size": 44,
+      "mode": "0o600",
+      "mtime": "2026-12-24T11:30:43.445262+08:00",
+      "sha256": "2193108ddfcdab4edc0f55022932c1220aee40653f7d5570cca271f2483fd94b",
+      "content_recorded": false
+    },
+    "file_service_token.txt": {
+      "size": 44,
+      "mode": "0o600",
+      "mtime": "2026-12-24T12:58:50.753062+08:00",
+      "sha256": "b0bf62669220ab50e85853781a1bd4c1c605520d7af455ebdc1270cb7a3fa63f",
+      "content_recorded": false
+    }
+  },
+  "platform_config_readonly_listing": {
+    "/etc/mcp-vm": [
+      "total 32",
+      "drwxr-xr-x 2 root root  135 Dec 24 19:10 .",
+      "drwxr-xr-x 1 root root 4096 Dec 24 19:10 ..",
+      "-rw-r--r-- 1 root root 6897 Dec 24 19:06 Caddyfile",
+      "-r--r--r-- 1 root root   19 Dec 24 19:10 image-version",
+      "-rw-r--r-- 1 root root 1705 Dec 24 19:06 supervisord.conf",
+      "-rw-r--r-- 1 root root  970 Dec 24 19:06 supervisord.proxy.conf"
+    ],
+    "/opt/gem": [
+      "total 440",
+      "drwxr-xr-x 1 root root  4096 Dec 24 22:04 .",
+      "drwxr-xr-x 1 root root  4096 Dec 24 22:03 ..",
+      "-rw-r--r-- 1 root root  6599 Dec 24 17:23 99-font-aliases.conf",
+      "-rwxr-xr-x 1 root root  3206 Dec 24 17:23 agent-browser-init.sh",
+      "-rwxr-xr-x 1 root root  1839 Dec 24 17:23 agent-browser-wrapper.sh",
+      "-rwxr-xr-x 1 root root  1380 Dec 24 17:23 aio-cli-wrapper.sh",
+      "-rw-r--r-- 1 root root    27 Dec 24 17:23 aio-mpl-fontconfig.pth",
+      "-rw-r--r-- 1 root root 10705 Dec 24 17:23 _aio_mpl_fontconfig.py",
+      "-rwxr-xr-x 1 root root    27 Dec 24 17:23 bashrc",
+      "drwxr-xr-x 2 root root    52 Dec 24 17:23 bin",
+      "-rwxr-xr-x 1 root root 16327 Dec 23 19:04 browser-ctl.sh",
+      "-rw-r--r-- 1 root root   321 Dec 24 17:23 browser-locale.sh",
+      "-rwxr-xr-x 1 root root 17075 Dec 24 17:23 browser-supervisor.py",
+      "-rwxr-xr-x 1 root root  1774 Dec 24 17:23 code-server.sh",
+      "-rwxr-xr-x 1 root root  1686 Dec 24 17:23 codex-config-overrides.py",
+      "drwxr-xr-x 3 root root    62 Dec 24 17:23 fcitx5",
+      "-rwxr-xr-x 1 root root  4224 Dec 24 17:23 gem_env.sh",
+      "-rwxr-xr-x 1 root root  2483 Dec 24 17:23 gem_init.sh",
+      "-rwxr-xr-x 1 root root 70994 Dec 24 17:23 gem.sh",
+      "-rw-r--r-- 1 root root  1813 Dec 24 17:23 gost-api-policy.py",
+      "-rw-r--r-- 1 user user  1771 Dec 24 22:04 gost-bypass.txt",
+      "-rw-r--r-- 1 user user     0 Dec 24 22:03 gost-hosts.txt",
+      "-rw------- 1 user user  3057 Dec 24 22:04 gost.yaml",
+      "-rwxr-xr-x 1 root root  1015 Dec 24 17:23 install-proxy-ca.sh"
+    ],
+    "/etc/nginx": [
+      "total 76",
+      "drwxr-xr-x 8 root root  395 Dec 24 17:24 .",
+      "drwxr-xr-x 1 root root 4096 Dec 24 19:10 ..",
+      "drwxr-xr-x 2 root root   27 Dec 12 04:55 conf.d",
+      "-rw-r--r-- 1 root root 1125 May 31  2023 fastcgi.conf",
+      "-rw-r--r-- 1 root root 1055 May 31  2023 fastcgi_params",
+      "-rw-r--r-- 1 root root 2837 May 31  2023 koi-utf",
+      "-rw-r--r-- 1 root root 2223 May 31  2023 koi-win",
+      "-rw-r--r-- 1 root root 3957 May 31  2023 mime.types",
+      "drwxr-xr-x 2 root root   27 Dec 12 04:55 modules-available",
+      "drwxr-xr-x 2 root root  238 Dec 24 17:24 modules-enabled",
+      "-rw-r--r-- 1 root root 1447 May 31  2023 nginx.conf",
+      "-rw-r--r-- 1 root root  180 May 31  2023 proxy_params",
+      "-rw-r--r-- 1 root root  636 May 31  2023 scgi_params",
+      "drwxr-xr-x 2 root root   46 Dec 24 17:24 sites-available",
+      "drwxr-xr-x 2 root root   46 Dec 24 17:24 sites-enabled",
+      "drwxr-xr-x 2 root root   80 Dec 24 17:24 snippets",
+      "-rw-r--r-- 1 root root  664 May 31  2023 uwsgi_params",
+      "-rw-r--r-- 1 root root 3071 May 31  2023 win-utf"
+    ]
+  },
+  "verdict": {
+    "clean": true,
+    "note": "True means baseline source/config/DB/venv/process state shows no change attributable to this supplemental round."
+  }
+}

@@ -1,0 +1,553 @@
+{
+  "manifest_name": "P4-C-supplemental-evidence",
+  "generated_at": "2026-12-24T22:21:24.421054+08:00",
+  "project_root_reference": "/home/user/personal-cloud (read-only; not modified this round)",
+  "experiment_root": "/tmp/p4c-supplemental-correction",
+  "prior_round_report_dir_note": "Prior acceptance reports live in /home/user/personal-cloud/reports/; original experiment files under /tmp/p4c-stage2-acceptance/ are absent.",
+  "prior_referenced_reports": [
+    "reports/P4-C-2A-dependency-protocol-acceptance.md",
+    "reports/P4-C-2B-ssrf-security-acceptance.md",
+    "reports/P4-C-2C-database-migration-acceptance.md",
+    "reports/P4-C-2A-2C-final-acceptance.md"
+  ],
+  "secret_scan": {
+    "rules": [
+      "private-key",
+      "bearer-token",
+      "authorization-header",
+      "credential-value"
+    ],
+    "hits": [],
+    "clean": true
+  },
+  "missing_prior_materials": [
+    "2A/dependency-lock",
+    "2A/sbom",
+    "2A/licenses",
+    "2B/dns",
+    "2B/socket"
+  ],
+  "files": [
+    {
+      "path": "2A/tests/run_tests.py",
+      "size_bytes": 27026,
+      "sha256": "4075ddb18227cbe7ea4b39bf98a760a2f079760578ff120919d588709d02b174",
+      "origin": "regenerated-isolated-experiment",
+      "redacted": true,
+      "original_prior_artifact_available": false,
+      "notes": "Newly generated in this supplemental round under /tmp isolation; not a front-wheel original artifact."
+    },
+    {
+      "path": "2A/tests/mock_server.py",
+      "size_bytes": 10461,
+      "sha256": "098c7d97a840c8ceb923532d0dab6badc07bb9d2109d42b3abf47e65c12ba287",
+      "origin": "regenerated-isolated-experiment",
+      "redacted": true,
+      "original_prior_artifact_available": false,
+      "notes": "Newly generated in this supplemental round under /tmp isolation; not a front-wheel original artifact."
+    },
+    {
+      "path": "2A/tests/README.md",
+      "size_bytes": 2656,
+      "sha256": "ecd0a11a7207701c638dd7a074c3edda0fdbee6f6d7cbf8b4034159686eac9d1",
+      "origin": "regenerated-isolated-experiment",
+      "redacted": true,
+      "original_prior_artifact_available": false,
+      "notes": "Newly generated in this supplemental round under /tmp isolation; not a front-wheel original artifact."
+    },
+    {
+      "path": "2A/raw-results/a3-corrected-results.json",
+      "size_bytes": 23285,
+      "sha256": "78e0a6eb54849c39a58f4bd8b86316d9c9c84b66c49c15401fe37c08f86d9d0a",
+      "origin": "regenerated-isolated-experiment",
+      "redacted": true,
+      "original_prior_artifact_available": false,
+      "notes": "Newly generated in this supplemental round under /tmp isolation; not a front-wheel original artifact."
+    },
+    {
+      "path": "2A/raw-results/run-log.txt",
+      "size_bytes": 1783,
+      "sha256": "51e087262fc036ddd7197136c5b36ac7d1940ac9ea96f4d680f6ea4b68a337d2",
+      "origin": "regenerated-isolated-experiment",
+      "redacted": true,
+      "original_prior_artifact_available": false,
+      "notes": "Newly generated in this supplemental round under /tmp isolation; not a front-wheel original artifact."
+    },
+    {
+      "path": "2A/raw-results/summary.md",
+      "size_bytes": 7652,
+      "sha256": "8fa8cb9c4fbf7baf58f15f7ca5c2b8fb738a88018763972d841441ddf150e5e6",
+      "origin": "regenerated-isolated-experiment",
+      "redacted": true,
+      "original_prior_artifact_available": false,
+      "notes": "Newly generated in this supplemental round under /tmp isolation; not a front-wheel original artifact."
+    },
+    {
+      "path": "2B/configuration/config.py",
+      "size_bytes": 8382,
+      "sha256": "e8df11db89a6e3dea813c77df0ac455f54bbf10e15df6c9eb01d31aebb56c45f",
+      "origin": "regenerated-isolated-experiment",
+      "redacted": true,
+      "original_prior_artifact_available": false,
+      "notes": "Newly generated in this supplemental round under /tmp isolation; not a front-wheel original artifact."
+    },
+    {
+      "path": "2B/source-ipclassify.py",
+      "size_bytes": 3762,
+      "sha256": "7382c962e78637517237db877234d792975cd9a1df6ba0cb32ccaaa96e535dff",
+      "origin": "regenerated-isolated-experiment",
+      "redacted": true,
+      "original_prior_artifact_available": false,
+      "notes": "Newly generated in this supplemental round under /tmp isolation; not a front-wheel original artifact."
+    },
+    {
+      "path": "2B/configuration/gateway_policy.py",
+      "size_bytes": 3166,
+      "sha256": "7b6a55b58909c80eb329d346f37f5cc653daf99bbb128c4acd460c7f5efb9e93",
+      "origin": "regenerated-isolated-experiment",
+      "redacted": true,
+      "original_prior_artifact_available": false,
+      "notes": "Newly generated in this supplemental round under /tmp isolation; not a front-wheel original artifact."
+    },
+    {
+      "path": "2B/configuration/__init__.py",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "origin": "regenerated-isolated-experiment",
+      "redacted": true,
+      "original_prior_artifact_available": false,
+      "notes": "Newly generated in this supplemental round under /tmp isolation; not a front-wheel original artifact."
+    },
+    {
+      "path": "2B/tests/run_isolation_tests.py",
+      "size_bytes": 12644,
+      "sha256": "5a5ac1867542040f81635dba02c5a40a106e48e4ed3c72012265d147f1a4f3ac",
+      "origin": "regenerated-isolated-experiment",
+      "redacted": true,
+      "original_prior_artifact_available": false,
+      "notes": "Newly generated in this supplemental round under /tmp isolation; not a front-wheel original artifact."
+    },
+    {
+      "path": "2B/raw-results/ssrf-isolation-results.json",
+      "size_bytes": 21831,
+      "sha256": "0312244b56ae1864384b258beb4585204a2a7e42dfe4cb43215a0044aaf65f1d",
+      "origin": "regenerated-isolated-experiment",
+      "redacted": true,
+      "original_prior_artifact_available": false,
+      "notes": "Newly generated in this supplemental round under /tmp isolation; not a front-wheel original artifact."
+    },
+    {
+      "path": "2B/configuration/config-analysis.md",
+      "size_bytes": 7332,
+      "sha256": "5979af505991b8422796873f43f8579a45ca6b159e8aa37239926e7d5ad5e28d",
+      "origin": "regenerated-isolated-experiment",
+      "redacted": true,
+      "original_prior_artifact_available": false,
+      "notes": "Newly generated in this supplemental round under /tmp isolation; not a front-wheel original artifact."
+    },
+    {
+      "path": "2B/raw-results/unverified-production.md",
+      "size_bytes": 2932,
+      "sha256": "38efada12075f07eced3ad6d08d8ad41844242693f53101083a233358dccc948",
+      "origin": "regenerated-isolated-experiment",
+      "redacted": true,
+      "original_prior_artifact_available": false,
+      "notes": "Newly generated in this supplemental round under /tmp isolation; not a front-wheel original artifact."
+    },
+    {
+      "path": "2B/raw-results/run-log.txt",
+      "size_bytes": 2829,
+      "sha256": "f7a97a00e1c18e06128641e0d813584b25fe4dfa61a18449272fe432d8a60aed",
+      "origin": "regenerated-isolated-experiment",
+      "redacted": true,
+      "original_prior_artifact_available": false,
+      "notes": "Newly generated in this supplemental round under /tmp isolation; not a front-wheel original artifact."
+    },
+    {
+      "path": "2B/configuration/test-mode-allow-loopback.json",
+      "size_bytes": 273,
+      "sha256": "2c441ef84b376c1fcf1c64448ac33166391cbedb3949a299882598442bcd6cc6",
+      "origin": "regenerated-isolated-experiment",
+      "redacted": true,
+      "original_prior_artifact_available": false,
+      "notes": "Newly generated in this supplemental round under /tmp isolation; not a front-wheel original artifact."
+    },
+    {
+      "path": "2B/configuration/production-conflict-loopback.json",
+      "size_bytes": 277,
+      "sha256": "341e7a68dabe6dbeb173739cdbf1dc57f60b7aac2a6199c49ec7d9853a32714d",
+      "origin": "regenerated-isolated-experiment",
+      "redacted": true,
+      "original_prior_artifact_available": false,
+      "notes": "Newly generated in this supplemental round under /tmp isolation; not a front-wheel original artifact."
+    },
+    {
+      "path": "protection/formal-protection-check.json",
+      "size_bytes": 9392,
+      "sha256": "3f7e07cc2bd8a5f12e080513bcd77287ba655a176c19c6dc7f6d5fc93a9e4a1e",
+      "origin": "formal-protection-readonly-check",
+      "redacted": true,
+      "original_prior_artifact_available": false,
+      "notes": "Newly generated in this supplemental round under /tmp isolation; not a front-wheel original artifact."
+    },
+    {
+      "path": "protection/check_protection.py",
+      "size_bytes": 11066,
+      "sha256": "bfe975d487847d9364ff2da95697680a584bd0ca14a33477ad43e250247e112a",
+      "origin": "formal-protection-readonly-check",
+      "redacted": true,
+      "original_prior_artifact_available": false,
+      "notes": "Newly generated in this supplemental round under /tmp isolation; not a front-wheel original artifact."
+    },
+    {
+      "path": "protection/github-push-record.md",
+      "size_bytes": 2268,
+      "sha256": "178aba68256caca69e1e1ac997c5b95b2aa82e62b9ba01720a303abfccf6e14b",
+      "origin": "formal-protection-readonly-check",
+      "redacted": true,
+      "original_prior_artifact_available": false,
+      "notes": "Newly generated in this supplemental round under /tmp isolation; not a front-wheel original artifact."
+    },
+    {
+      "path": "2A/protocol-samples/A3-05-a-first-initialize-request.json",
+      "size_bytes": 138,
+      "sha256": "9ea90b179b3148d086b334d6fe4d683c914b690185b4d2b3afc8483ae3c5bbdd",
+      "origin": "regenerated-isolated-experiment",
+      "redacted": true,
+      "original_prior_artifact_available": false,
+      "notes": "Newly generated in this supplemental round under /tmp isolation; not a front-wheel original artifact."
+    },
+    {
+      "path": "2A/protocol-samples/A3-05-a-first-initialize-response.json",
+      "size_bytes": 255,
+      "sha256": "bc5511c9228a86f79ada87203eb37c4e71b976050a4a394190ffd7719e833b16",
+      "origin": "regenerated-isolated-experiment",
+      "redacted": true,
+      "original_prior_artifact_available": false,
+      "notes": "Newly generated in this supplemental round under /tmp isolation; not a front-wheel original artifact."
+    },
+    {
+      "path": "2A/protocol-samples/A3-05-b-repeat-initialize-request.json",
+      "size_bytes": 138,
+      "sha256": "7f6e3f3f6f5f81ef84455771671f96655e98216b476e0416f40417c7824a2a90",
+      "origin": "regenerated-isolated-experiment",
+      "redacted": true,
+      "original_prior_artifact_available": false,
+      "notes": "Newly generated in this supplemental round under /tmp isolation; not a front-wheel original artifact."
+    },
+    {
+      "path": "2A/protocol-samples/A3-05-b-repeat-initialize-response.json",
+      "size_bytes": 155,
+      "sha256": "27b881fc78f3a988ab93454ff97fbae278ce55be6b9f3e10ae33b283da4cf9a8",
+      "origin": "regenerated-isolated-experiment",
+      "redacted": true,
+      "original_prior_artifact_available": false,
+      "notes": "Newly generated in this supplemental round under /tmp isolation; not a front-wheel original artifact."
+    },
+    {
+      "path": "2A/protocol-samples/A3-05-c-invalid-request-in-session-request.json",
+      "size_bytes": 49,
+      "sha256": "d90212d1b851dba0eb3ea95c85bf2492a71b8e6509f2cee5baec1e8c110124ce",
+      "origin": "regenerated-isolated-experiment",
+      "redacted": true,
+      "original_prior_artifact_available": false,
+      "notes": "Newly generated in this supplemental round under /tmp isolation; not a front-wheel original artifact."
+    },
+    {
+      "path": "2A/protocol-samples/A3-05-c-invalid-request-in-session-response.json",
+      "size_bytes": 126,
+      "sha256": "037e1fe6938f8a5a5ad4ddb836c5a0a895eea3ff9a132df0b02546b69449bc69",
+      "origin": "regenerated-isolated-experiment",
+      "redacted": true,
+      "original_prior_artifact_available": false,
+      "notes": "Newly generated in this supplemental round under /tmp isolation; not a front-wheel original artifact."
+    },
+    {
+      "path": "2A/protocol-samples/A3-05-d-unknown-session-request.json",
+      "size_bytes": 75,
+      "sha256": "b898f66289e9d4098cb5acb6e6d475491e0489ce1780ed9a3c005939cfaeedb2",
+      "origin": "regenerated-isolated-experiment",
+      "redacted": true,
+      "original_prior_artifact_available": false,
+      "notes": "Newly generated in this supplemental round under /tmp isolation; not a front-wheel original artifact."
+    },
+    {
+      "path": "2A/protocol-samples/A3-05-d-unknown-session-response.json",
+      "size_bytes": 117,
+      "sha256": "cf7dd47c9008146c6eb554496c5c680bb86d6e0bd75ee04307edfd8872b78d30",
+      "origin": "regenerated-isolated-experiment",
+      "redacted": true,
+      "original_prior_artifact_available": false,
+      "notes": "Newly generated in this supplemental round under /tmp isolation; not a front-wheel original artifact."
+    },
+    {
+      "path": "2A/protocol-samples/A3-09-0-fresh-session-initialize-request.json",
+      "size_bytes": 139,
+      "sha256": "e31127144262dde81bc3a66f807771c06d5eaf45649a79053c95d1da914a9dee",
+      "origin": "regenerated-isolated-experiment",
+      "redacted": true,
+      "original_prior_artifact_available": false,
+      "notes": "Newly generated in this supplemental round under /tmp isolation; not a front-wheel original artifact."
+    },
+    {
+      "path": "2A/protocol-samples/A3-09-0-fresh-session-initialize-response.json",
+      "size_bytes": 256,
+      "sha256": "46e8420861d9b34b4a32c6f95b6d594a5ee2b0f7b6f61c79b57c16c908386168",
+      "origin": "regenerated-isolated-experiment",
+      "redacted": true,
+      "original_prior_artifact_available": false,
+      "notes": "Newly generated in this supplemental round under /tmp isolation; not a front-wheel original artifact."
+    },
+    {
+      "path": "2A/protocol-samples/A3-09-a-first-registration-request.json",
+      "size_bytes": 177,
+      "sha256": "a986e13889d11777aa73ba7053131b01b427886bcda204e8ccde1ec92ae5a825",
+      "origin": "regenerated-isolated-experiment",
+      "redacted": true,
+      "original_prior_artifact_available": false,
+      "notes": "Newly generated in this supplemental round under /tmp isolation; not a front-wheel original artifact."
+    },
+    {
+      "path": "2A/protocol-samples/A3-09-a-first-registration-response.json",
+      "size_bytes": 202,
+      "sha256": "12f30fb8219b105e3923ea3d4b85095d3bae34f0fd815fa2b63fa65ccff40747",
+      "origin": "regenerated-isolated-experiment",
+      "redacted": true,
+      "original_prior_artifact_available": false,
+      "notes": "Newly generated in this supplemental round under /tmp isolation; not a front-wheel original artifact."
+    },
+    {
+      "path": "2A/protocol-samples/A3-09-b-second-registration-request.json",
+      "size_bytes": 177,
+      "sha256": "17e6ebe3949562ed861db22946627d580a3adde9566a0172b3f3fe7ba58fc333",
+      "origin": "regenerated-isolated-experiment",
+      "redacted": true,
+      "original_prior_artifact_available": false,
+      "notes": "Newly generated in this supplemental round under /tmp isolation; not a front-wheel original artifact."
+    },
+    {
+      "path": "2A/protocol-samples/A3-09-b-second-registration-response.json",
+      "size_bytes": 201,
+      "sha256": "7ed47c84f33f714c90b94328536b10754d8fb9b92e12a0c413c29cdd372bc680",
+      "origin": "regenerated-isolated-experiment",
+      "redacted": true,
+      "original_prior_artifact_available": false,
+      "notes": "Newly generated in this supplemental round under /tmp isolation; not a front-wheel original artifact."
+    },
+    {
+      "path": "2A/protocol-samples/A3-09-c-registry-listing-request.json",
+      "size_bytes": 76,
+      "sha256": "a164b6371509b62da398eb39a548aaddb87ff8fc6a19b19b1fed7f2a5b7c7149",
+      "origin": "regenerated-isolated-experiment",
+      "redacted": true,
+      "original_prior_artifact_available": false,
+      "notes": "Newly generated in this supplemental round under /tmp isolation; not a front-wheel original artifact."
+    },
+    {
+      "path": "2A/protocol-samples/A3-09-c-registry-listing-response.json",
+      "size_bytes": 150,
+      "sha256": "19daedd5001c846604c437f37503a2597a4f7bdfaf3ea61fa5f5b0f310523aba",
+      "origin": "regenerated-isolated-experiment",
+      "redacted": true,
+      "original_prior_artifact_available": false,
+      "notes": "Newly generated in this supplemental round under /tmp isolation; not a front-wheel original artifact."
+    },
+    {
+      "path": "2A/protocol-samples/A3-09-d-call-after-duplicate-registration-request.json",
+      "size_bytes": 121,
+      "sha256": "c1aacc3583f27daac0dc73beee7127c41a712017b021b04c953206a28e4cdef7",
+      "origin": "regenerated-isolated-experiment",
+      "redacted": true,
+      "original_prior_artifact_available": false,
+      "notes": "Newly generated in this supplemental round under /tmp isolation; not a front-wheel original artifact."
+    },
+    {
+      "path": "2A/protocol-samples/A3-09-d-call-after-duplicate-registration-response.json",
+      "size_bytes": 172,
+      "sha256": "9f5b111296989514b4cd564c2e94926340b8710d02124d27c4f97e13ec6f26ca",
+      "origin": "regenerated-isolated-experiment",
+      "redacted": true,
+      "original_prior_artifact_available": false,
+      "notes": "Newly generated in this supplemental round under /tmp isolation; not a front-wheel original artifact."
+    },
+    {
+      "path": "2A/protocol-samples/A3-12-a-no-session-id-request.json",
+      "size_bytes": 80,
+      "sha256": "dd6a435f7574051ca110434c95d6fd67bf150881bbfb1c8a6b18570cc28594cf",
+      "origin": "regenerated-isolated-experiment",
+      "redacted": true,
+      "original_prior_artifact_available": false,
+      "notes": "Newly generated in this supplemental round under /tmp isolation; not a front-wheel original artifact."
+    },
+    {
+      "path": "2A/protocol-samples/A3-12-a-no-session-id-response.json",
+      "size_bytes": 108,
+      "sha256": "e39eabad97b0cdded52f40c49ed37ef4d80ba3da69c3a44536047ab5e070b88e",
+      "origin": "regenerated-isolated-experiment",
+      "redacted": true,
+      "original_prior_artifact_available": false,
+      "notes": "Newly generated in this supplemental round under /tmp isolation; not a front-wheel original artifact."
+    },
+    {
+      "path": "2A/protocol-samples/A3-12-b-valid-session-id-request.json",
+      "size_bytes": 80,
+      "sha256": "805a5b79c28428fa40b3a0136a1673640cb6b1705d1f0203472beb11b924e278",
+      "origin": "regenerated-isolated-experiment",
+      "redacted": true,
+      "original_prior_artifact_available": false,
+      "notes": "Newly generated in this supplemental round under /tmp isolation; not a front-wheel original artifact."
+    },
+    {
+      "path": "2A/protocol-samples/A3-12-b-valid-session-id-response.json",
+      "size_bytes": 122,
+      "sha256": "7eab522f42867b8b79c453e9cd5cf2a7441e400755d569b28a930f7b6f694d17",
+      "origin": "regenerated-isolated-experiment",
+      "redacted": true,
+      "original_prior_artifact_available": false,
+      "notes": "Newly generated in this supplemental round under /tmp isolation; not a front-wheel original artifact."
+    },
+    {
+      "path": "2A/protocol-samples/A3-15-a-tool-internal-failure-request.json",
+      "size_bytes": 125,
+      "sha256": "578419e189462c4dca646b65c9be4696331a489f29a294456e7e348dd39db1cc",
+      "origin": "regenerated-isolated-experiment",
+      "redacted": true,
+      "original_prior_artifact_available": false,
+      "notes": "Newly generated in this supplemental round under /tmp isolation; not a front-wheel original artifact."
+    },
+    {
+      "path": "2A/protocol-samples/A3-15-a-tool-internal-failure-response.json",
+      "size_bytes": 190,
+      "sha256": "5409f5820c622c0d7883eb39a9dcfbe2cf71bf41c571f07b68cce90655b644c7",
+      "origin": "regenerated-isolated-experiment",
+      "redacted": true,
+      "original_prior_artifact_available": false,
+      "notes": "Newly generated in this supplemental round under /tmp isolation; not a front-wheel original artifact."
+    },
+    {
+      "path": "2A/protocol-samples/A3-15-b-tool-not-found-request.json",
+      "size_bytes": 125,
+      "sha256": "425ecaa1cff943bc472d7005ed67639505d732385263a3105fe389a56affeeb7",
+      "origin": "regenerated-isolated-experiment",
+      "redacted": true,
+      "original_prior_artifact_available": false,
+      "notes": "Newly generated in this supplemental round under /tmp isolation; not a front-wheel original artifact."
+    },
+    {
+      "path": "2A/protocol-samples/A3-15-b-tool-not-found-response.json",
+      "size_bytes": 116,
+      "sha256": "e9a6a18c8c9cc5f491ab4cbbaac98b8639b98b15baf8871456c1dc8bd37cd2f5",
+      "origin": "regenerated-isolated-experiment",
+      "redacted": true,
+      "original_prior_artifact_available": false,
+      "notes": "Newly generated in this supplemental round under /tmp isolation; not a front-wheel original artifact."
+    },
+    {
+      "path": "2A/protocol-samples/A3-15-c-malformed-json-request.json",
+      "size_bytes": 64,
+      "sha256": "bbb85382f9316235ab47f6ad5b7b0e4c50555b608aab378d70e9ad2f2a2df4be",
+      "origin": "regenerated-isolated-experiment",
+      "redacted": true,
+      "original_prior_artifact_available": false,
+      "notes": "Newly generated in this supplemental round under /tmp isolation; not a front-wheel original artifact."
+    },
+    {
+      "path": "2A/protocol-samples/A3-15-c-malformed-json-response.json",
+      "size_bytes": 103,
+      "sha256": "65f8b23ff5ad0aac2168175a874311fa7d914f55be9ef0d2bec36cc92bab3b45",
+      "origin": "regenerated-isolated-experiment",
+      "redacted": true,
+      "original_prior_artifact_available": false,
+      "notes": "Newly generated in this supplemental round under /tmp isolation; not a front-wheel original artifact."
+    },
+    {
+      "path": "2A/protocol-samples/A3-15-d-invalid-request-shape-request.json",
+      "size_bytes": 38,
+      "sha256": "f4aca26e2ae3c6c8463432d73e77a171cc470467811915372a6724a4c102dd4a",
+      "origin": "regenerated-isolated-experiment",
+      "redacted": true,
+      "original_prior_artifact_available": false,
+      "notes": "Newly generated in this supplemental round under /tmp isolation; not a front-wheel original artifact."
+    },
+    {
+      "path": "2A/protocol-samples/A3-15-d-invalid-request-shape-response.json",
+      "size_bytes": 129,
+      "sha256": "aa252e3328361a78e03f810ff9db185093511087feb5230f62c0d5d30ffd40dd",
+      "origin": "regenerated-isolated-experiment",
+      "redacted": true,
+      "original_prior_artifact_available": false,
+      "notes": "Newly generated in this supplemental round under /tmp isolation; not a front-wheel original artifact."
+    },
+    {
+      "path": "P4-C-2A-2B-supplemental-correction.md",
+      "size_bytes": 22424,
+      "sha256": "3aacfe68c3f68dede0a2908bd1f881fc8bf99f60e920c6a5271d88e8ad88dbc1",
+      "origin": "regenerated-isolated-experiment",
+      "redacted": true,
+      "original_prior_artifact_available": false,
+      "notes": "Newly generated in this supplemental round under /tmp isolation; not a front-wheel original artifact."
+    },
+    {
+      "path": "README.md",
+      "size_bytes": 3396,
+      "sha256": "9e52b4eccd065addee875e0a5777901b16d52b9133023cf07f19feb3811e971c",
+      "origin": "regenerated-isolated-experiment",
+      "redacted": true,
+      "original_prior_artifact_available": false,
+      "notes": "Newly generated in this supplemental round under /tmp isolation; not a front-wheel original artifact."
+    },
+    {
+      "path": "2A/dependency-lock/MISSING.md",
+      "size_bytes": 450,
+      "sha256": "de8a9eb8c84217b3f4c1807e1778940a49aeb6e39b8c09ca15fb5d7cba47b396",
+      "origin": "missing-record",
+      "redacted": true,
+      "original_prior_artifact_available": false,
+      "notes": "2A 依赖锁定文件（前轮路径 /tmp/p4c-stage2-acceptance/2a-dependency/requirements-lock.txt）"
+    },
+    {
+      "path": "2A/sbom/MISSING.md",
+      "size_bytes": 434,
+      "sha256": "8794aac4d82c1892325c93c21d49ee50683dd26694e4aab79638ec49524fa469",
+      "origin": "missing-record",
+      "redacted": true,
+      "original_prior_artifact_available": false,
+      "notes": "2A SBOM CycloneDX（前轮路径 /tmp/p4c-stage2-acceptance/2a-dependency/sbom.json）"
+    },
+    {
+      "path": "2A/licenses/MISSING.md",
+      "size_bytes": 455,
+      "sha256": "7fd194025b562949d718d1bccfa19df49cef16d0f10c27c9ecf4cdd23c6d816f",
+      "origin": "missing-record",
+      "redacted": true,
+      "original_prior_artifact_available": false,
+      "notes": "2A 许可证清单（前轮路径 /tmp/p4c-stage2-acceptance/2a-dependency/licenses/license-inventory.md）"
+    },
+    {
+      "path": "2B/dns/MISSING.md",
+      "size_bytes": 449,
+      "sha256": "4cbf688f6254e73cb7fff3d74399190190ba4e6dbe5c4d546813bfea8b200e7e",
+      "origin": "missing-record",
+      "redacted": true,
+      "original_prior_artifact_available": false,
+      "notes": "2B DNS Mock 测试记录（前轮路径 /tmp/p4c-stage2-acceptance/2b-ssrf/results/ 下 DNS 记录）"
+    },
+    {
+      "path": "2B/socket/MISSING.md",
+      "size_bytes": 460,
+      "sha256": "ea4ec3b62ec0f44780a5f91bd9ffb4ae5f0218b4791709e2278329638097b77a",
+      "origin": "missing-record",
+      "redacted": true,
+      "original_prior_artifact_available": false,
+      "notes": "2B Socket 对端验证记录（前轮路径 /tmp/p4c-stage2-acceptance/2b-ssrf/results/ 下 peer 核验记录）"
+    },
+    {
+      "path": "checksums/SHA256SUMS",
+      "size_bytes": 6416,
+      "sha256": "69ab485664b85b530946e1b76b2173ac98321526c1e147f63dc16df0d03bf1f6",
+      "origin": "checksum-manifest",
+      "redacted": true,
+      "original_prior_artifact_available": false
+    }
+  ]
+}
