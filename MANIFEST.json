@@ -1,0 +1,1784 @@
+{
+  "schema_version": "phase0a-1.0",
+  "backup_started_at": "2026-12-25T19:08:04+08:00",
+  "backup_completed_at": "2026-12-25T19:08:05+08:00",
+  "project_root": "/home/user/personal-cloud",
+  "backup_directory": "/home/user/personal-cloud/backups/phase0a-20261225-190804",
+  "timezone": "Asia/Shanghai",
+  "databases": [
+    {
+      "label": "file_service.db",
+      "source_path": "/home/user/personal-cloud/data/sqlite/file_service.db",
+      "backup_path": "/home/user/personal-cloud/backups/phase0a-20261225-190804/databases/file_service.db",
+      "source_size": 32768,
+      "source_sha256": "b784238d5de6600895ba3e1800c4a37adde817543a62b650b6499362a23794fc",
+      "backup_size": 32768,
+      "backup_sha256": "6d5acbc7eb3f735baac3c2b6c08eb77c2b328583eafc645318488323a16c6ff6",
+      "sqlite_version": "3.49.1",
+      "source_journal_mode": "wal",
+      "table_count": 4,
+      "record_counts": {
+        "audit_logs": 18,
+        "files": 0,
+        "folders": 0,
+        "schema_version": 1
+      },
+      "verification": {
+        "path": "/home/user/personal-cloud/backups/phase0a-20261225-190804/databases/file_service.db",
+        "exists": true,
+        "errors": [],
+        "size": 32768,
+        "mode": "0o600",
+        "uid": 1234,
+        "gid": 1234,
+        "mtime_ns": 1798196885108440000,
+        "mtime": "2026-12-25T19:08:05+08:00",
+        "sha256": "6d5acbc7eb3f735baac3c2b6c08eb77c2b328583eafc645318488323a16c6ff6",
+        "sidecars": {},
+        "sqlite_version": "3.49.1",
+        "journal_mode": "wal",
+        "objects": [
+          {
+            "type": "table",
+            "name": "audit_logs",
+            "sql": "CREATE TABLE audit_logs (\n                audit_id INTEGER PRIMARY KEY AUTOINCREMENT,\n                action TEXT NOT NULL,\n                object_type TEXT NOT NULL,\n                object_id TEXT,\n                detail TEXT,\n                result TEXT NOT NULL,\n                created_at TEXT NOT NULL\n            )"
+          },
+          {
+            "type": "table",
+            "name": "files",
+            "sql": "CREATE TABLE files (\n                file_id TEXT PRIMARY KEY,\n                folder_id TEXT,\n                display_name TEXT NOT NULL,\n                stored_name TEXT NOT NULL,\n                rel_path TEXT NOT NULL,\n                size_bytes INTEGER NOT NULL,\n                mime_type TEXT,\n                created_at TEXT NOT NULL,\n                updated_at TEXT NOT NULL,\n                FOREIGN KEY (folder_id) REFERENCES folders(folder_id) ON DELETE RESTRICT\n            )"
+          },
+          {
+            "type": "table",
+            "name": "folders",
+            "sql": "CREATE TABLE folders (\n                folder_id TEXT PRIMARY KEY,\n                parent_id TEXT,\n                name TEXT NOT NULL,\n                created_at TEXT NOT NULL,\n                updated_at TEXT NOT NULL,\n                FOREIGN KEY (parent_id) REFERENCES folders(folder_id) ON DELETE RESTRICT\n            )"
+          },
+          {
+            "type": "table",
+            "name": "schema_version",
+            "sql": "CREATE TABLE schema_version (\n                version INTEGER PRIMARY KEY,\n                applied_at TEXT NOT NULL\n            )"
+          }
+        ],
+        "tables": [
+          {
+            "name": "audit_logs",
+            "sql": "CREATE TABLE audit_logs (\n                audit_id INTEGER PRIMARY KEY AUTOINCREMENT,\n                action TEXT NOT NULL,\n                object_type TEXT NOT NULL,\n                object_id TEXT,\n                detail TEXT,\n                result TEXT NOT NULL,\n                created_at TEXT NOT NULL\n            )",
+            "columns": [
+              {
+                "cid": 0,
+                "name": "audit_id",
+                "type": "INTEGER",
+                "notnull": 0,
+                "default_value": null,
+                "primary_key": 1
+              },
+              {
+                "cid": 1,
+                "name": "action",
+                "type": "TEXT",
+                "notnull": 1,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 2,
+                "name": "object_type",
+                "type": "TEXT",
+                "notnull": 1,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 3,
+                "name": "object_id",
+                "type": "TEXT",
+                "notnull": 0,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 4,
+                "name": "detail",
+                "type": "TEXT",
+                "notnull": 0,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 5,
+                "name": "result",
+                "type": "TEXT",
+                "notnull": 1,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 6,
+                "name": "created_at",
+                "type": "TEXT",
+                "notnull": 1,
+                "default_value": null,
+                "primary_key": 0
+              }
+            ],
+            "record_count": 18,
+            "indexes": []
+          },
+          {
+            "name": "files",
+            "sql": "CREATE TABLE files (\n                file_id TEXT PRIMARY KEY,\n                folder_id TEXT,\n                display_name TEXT NOT NULL,\n                stored_name TEXT NOT NULL,\n                rel_path TEXT NOT NULL,\n                size_bytes INTEGER NOT NULL,\n                mime_type TEXT,\n                created_at TEXT NOT NULL,\n                updated_at TEXT NOT NULL,\n                FOREIGN KEY (folder_id) REFERENCES folders(folder_id) ON DELETE RESTRICT\n            )",
+            "columns": [
+              {
+                "cid": 0,
+                "name": "file_id",
+                "type": "TEXT",
+                "notnull": 0,
+                "default_value": null,
+                "primary_key": 1
+              },
+              {
+                "cid": 1,
+                "name": "folder_id",
+                "type": "TEXT",
+                "notnull": 0,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 2,
+                "name": "display_name",
+                "type": "TEXT",
+                "notnull": 1,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 3,
+                "name": "stored_name",
+                "type": "TEXT",
+                "notnull": 1,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 4,
+                "name": "rel_path",
+                "type": "TEXT",
+                "notnull": 1,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 5,
+                "name": "size_bytes",
+                "type": "INTEGER",
+                "notnull": 1,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 6,
+                "name": "mime_type",
+                "type": "TEXT",
+                "notnull": 0,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 7,
+                "name": "created_at",
+                "type": "TEXT",
+                "notnull": 1,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 8,
+                "name": "updated_at",
+                "type": "TEXT",
+                "notnull": 1,
+                "default_value": null,
+                "primary_key": 0
+              }
+            ],
+            "record_count": 0,
+            "indexes": [
+              {
+                "name": "sqlite_autoindex_files_1",
+                "unique": true,
+                "origin": "pk",
+                "partial": false
+              }
+            ]
+          },
+          {
+            "name": "folders",
+            "sql": "CREATE TABLE folders (\n                folder_id TEXT PRIMARY KEY,\n                parent_id TEXT,\n                name TEXT NOT NULL,\n                created_at TEXT NOT NULL,\n                updated_at TEXT NOT NULL,\n                FOREIGN KEY (parent_id) REFERENCES folders(folder_id) ON DELETE RESTRICT\n            )",
+            "columns": [
+              {
+                "cid": 0,
+                "name": "folder_id",
+                "type": "TEXT",
+                "notnull": 0,
+                "default_value": null,
+                "primary_key": 1
+              },
+              {
+                "cid": 1,
+                "name": "parent_id",
+                "type": "TEXT",
+                "notnull": 0,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 2,
+                "name": "name",
+                "type": "TEXT",
+                "notnull": 1,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 3,
+                "name": "created_at",
+                "type": "TEXT",
+                "notnull": 1,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 4,
+                "name": "updated_at",
+                "type": "TEXT",
+                "notnull": 1,
+                "default_value": null,
+                "primary_key": 0
+              }
+            ],
+            "record_count": 0,
+            "indexes": [
+              {
+                "name": "sqlite_autoindex_folders_1",
+                "unique": true,
+                "origin": "pk",
+                "partial": false
+              }
+            ]
+          },
+          {
+            "name": "schema_version",
+            "sql": "CREATE TABLE schema_version (\n                version INTEGER PRIMARY KEY,\n                applied_at TEXT NOT NULL\n            )",
+            "columns": [
+              {
+                "cid": 0,
+                "name": "version",
+                "type": "INTEGER",
+                "notnull": 0,
+                "default_value": null,
+                "primary_key": 1
+              },
+              {
+                "cid": 1,
+                "name": "applied_at",
+                "type": "TEXT",
+                "notnull": 1,
+                "default_value": null,
+                "primary_key": 0
+              }
+            ],
+            "record_count": 1,
+            "indexes": []
+          }
+        ],
+        "table_count": 4,
+        "record_counts": {
+          "audit_logs": 18,
+          "files": 0,
+          "folders": 0,
+          "schema_version": 1
+        },
+        "integrity_check": [
+          "ok"
+        ],
+        "integrity_ok": true,
+        "foreign_key_check": [],
+        "foreign_key_violation_count": 0
+      },
+      "baseline_diff": {
+        "source_path": "/home/user/personal-cloud/data/sqlite/file_service.db",
+        "changed_fields": [],
+        "structure_changed": false,
+        "sidecar_changes": {
+          "-shm": {
+            "before": {
+              "relative_path": "file_service.db-shm",
+              "name": "file_service.db-shm",
+              "type": "file",
+              "size": 32768,
+              "mode": "0o600",
+              "uid": 1234,
+              "gid": 1234,
+              "mtime_ns": 1798182947320432000,
+              "mtime": "2026-12-25T15:15:47+08:00",
+              "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+            },
+            "after": {
+              "relative_path": "file_service.db-shm",
+              "name": "file_service.db-shm",
+              "type": "file",
+              "size": 32768,
+              "mode": "0o600",
+              "uid": 1234,
+              "gid": 1234,
+              "mtime_ns": 1798196885103169000,
+              "mtime": "2026-12-25T19:08:05+08:00",
+              "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+            }
+          }
+        },
+        "content_changed": false,
+        "metadata_changed": true
+      }
+    },
+    {
+      "label": "ai_center.db",
+      "source_path": "/home/user/personal-cloud/data/sqlite/ai_center.db",
+      "backup_path": "/home/user/personal-cloud/backups/phase0a-20261225-190804/databases/ai_center.db",
+      "source_size": 159744,
+      "source_sha256": "038a6bf1aca670f3af8609c58b38e07a98b9e10ee5c09b5b0ab7e62ce14cddc9",
+      "backup_size": 159744,
+      "backup_sha256": "40dd53cf54db1e5b68620fcc366677716f14a6927f05e91f7dd8629a454a4fef",
+      "sqlite_version": "3.49.1",
+      "source_journal_mode": "wal",
+      "table_count": 8,
+      "record_counts": {
+        "agent_permissions": 0,
+        "agent_runs": 0,
+        "agents": 0,
+        "audit_logs": 0,
+        "models": 0,
+        "providers": 0,
+        "run_steps": 0,
+        "schema_version": 1
+      },
+      "verification": {
+        "path": "/home/user/personal-cloud/backups/phase0a-20261225-190804/databases/ai_center.db",
+        "exists": true,
+        "errors": [],
+        "size": 159744,
+        "mode": "0o600",
+        "uid": 1234,
+        "gid": 1234,
+        "mtime_ns": 1798196885252301000,
+        "mtime": "2026-12-25T19:08:05+08:00",
+        "sha256": "40dd53cf54db1e5b68620fcc366677716f14a6927f05e91f7dd8629a454a4fef",
+        "sidecars": {},
+        "sqlite_version": "3.49.1",
+        "journal_mode": "wal",
+        "objects": [
+          {
+            "type": "index",
+            "name": "idx_agents_enabled",
+            "sql": "CREATE INDEX idx_agents_enabled ON agents(enabled)"
+          },
+          {
+            "type": "index",
+            "name": "idx_agents_model",
+            "sql": "CREATE INDEX idx_agents_model ON agents(model_id)"
+          },
+          {
+            "type": "index",
+            "name": "idx_agents_type",
+            "sql": "CREATE INDEX idx_agents_type ON agents(agent_type)"
+          },
+          {
+            "type": "index",
+            "name": "idx_audit_actor",
+            "sql": "CREATE INDEX idx_audit_actor ON audit_logs(actor_type, actor_id)"
+          },
+          {
+            "type": "index",
+            "name": "idx_audit_resource",
+            "sql": "CREATE INDEX idx_audit_resource ON audit_logs(resource_type, resource_id)"
+          },
+          {
+            "type": "index",
+            "name": "idx_audit_result",
+            "sql": "CREATE INDEX idx_audit_result ON audit_logs(result)"
+          },
+          {
+            "type": "index",
+            "name": "idx_audit_ts_action",
+            "sql": "CREATE INDEX idx_audit_ts_action ON audit_logs(timestamp, action)"
+          },
+          {
+            "type": "index",
+            "name": "idx_models_name",
+            "sql": "CREATE INDEX idx_models_name ON models(model_name)"
+          },
+          {
+            "type": "index",
+            "name": "idx_models_provider",
+            "sql": "CREATE INDEX idx_models_provider ON models(provider_id, enabled)"
+          },
+          {
+            "type": "index",
+            "name": "idx_perm_agent_resource",
+            "sql": "CREATE INDEX idx_perm_agent_resource ON agent_permissions(agent_id, resource_type, resource_id)"
+          },
+          {
+            "type": "index",
+            "name": "idx_perm_mode",
+            "sql": "CREATE INDEX idx_perm_mode ON agent_permissions(agent_id, permission_mode)"
+          },
+          {
+            "type": "index",
+            "name": "idx_providers_enabled",
+            "sql": "CREATE INDEX idx_providers_enabled ON providers(enabled)"
+          },
+          {
+            "type": "index",
+            "name": "idx_providers_protocol",
+            "sql": "CREATE INDEX idx_providers_protocol ON providers(protocol)"
+          },
+          {
+            "type": "index",
+            "name": "idx_runs_agent_status",
+            "sql": "CREATE INDEX idx_runs_agent_status ON agent_runs(agent_id, status, created_at)"
+          },
+          {
+            "type": "index",
+            "name": "idx_runs_parent",
+            "sql": "CREATE INDEX idx_runs_parent ON agent_runs(parent_run_id)"
+          },
+          {
+            "type": "index",
+            "name": "idx_steps_run_order",
+            "sql": "CREATE INDEX idx_steps_run_order ON run_steps(run_id, step_order)"
+          },
+          {
+            "type": "index",
+            "name": "idx_steps_status",
+            "sql": "CREATE INDEX idx_steps_status ON run_steps(status)"
+          },
+          {
+            "type": "table",
+            "name": "agent_permissions",
+            "sql": "CREATE TABLE agent_permissions (\n        permission_id TEXT PRIMARY KEY,\n        agent_id TEXT NOT NULL,\n        resource_type TEXT NOT NULL\n            CHECK (resource_type IN (\n                'provider', 'model', 'mcp_tool', 'knowledge_base',\n                'web_search', 'web_fetch', 'code_repo'\n            )),\n        resource_id TEXT NOT NULL,\n        permission_mode TEXT NOT NULL CHECK (permission_mode IN ('allow', 'deny')),\n        constraints TEXT NOT NULL DEFAULT '{}',\n        created_at TEXT NOT NULL,\n        updated_at TEXT NOT NULL,\n        FOREIGN KEY (agent_id) REFERENCES agents(agent_id) ON DELETE CASCADE,\n        UNIQUE (agent_id, resource_type, resource_id)\n    )"
+          },
+          {
+            "type": "table",
+            "name": "agent_runs",
+            "sql": "CREATE TABLE agent_runs (\n        run_id TEXT PRIMARY KEY,\n        agent_id TEXT NOT NULL,\n        parent_run_id TEXT,\n        model_id TEXT,\n        model_name_snapshot TEXT,\n        provider_id_snapshot TEXT,\n        provider_name_snapshot TEXT,\n        status TEXT NOT NULL CHECK (status IN (\n            'pending', 'running', 'waiting_approval', 'succeeded',\n            'failed', 'denied', 'canceled'\n        )),\n        trigger_type TEXT NOT NULL DEFAULT 'manual'\n            CHECK (trigger_type IN ('manual', 'agent')),\n        steps_used INTEGER NOT NULL DEFAULT 0,\n        model_calls_used INTEGER NOT NULL DEFAULT 0,\n        started_at TEXT,\n        finished_at TEXT,\n        error_category TEXT,\n        error_message TEXT,\n        input_summary TEXT,\n        output_summary TEXT,\n        created_at TEXT NOT NULL,\n        FOREIGN KEY (agent_id) REFERENCES agents(agent_id) ON DELETE RESTRICT,\n        FOREIGN KEY (parent_run_id) REFERENCES agent_runs(run_id) ON DELETE SET NULL,\n        FOREIGN KEY (model_id) REFERENCES models(model_id) ON DELETE SET NULL\n    )"
+          },
+          {
+            "type": "table",
+            "name": "agents",
+            "sql": "CREATE TABLE agents (\n        agent_id TEXT PRIMARY KEY,\n        name TEXT NOT NULL UNIQUE,\n        description TEXT,\n        system_prompt TEXT NOT NULL,\n        model_id TEXT,\n        agent_type TEXT NOT NULL,\n        max_steps INTEGER NOT NULL,\n        max_runtime_seconds INTEGER NOT NULL,\n        max_model_calls INTEGER NOT NULL,\n        max_context_tokens INTEGER NOT NULL,\n        max_concurrency INTEGER NOT NULL DEFAULT 1,\n        enabled INTEGER NOT NULL DEFAULT 1,\n        created_at TEXT NOT NULL,\n        updated_at TEXT NOT NULL,\n        FOREIGN KEY (model_id) REFERENCES models(model_id) ON DELETE SET NULL\n    )"
+          },
+          {
+            "type": "table",
+            "name": "audit_logs",
+            "sql": "CREATE TABLE audit_logs (\n        audit_id TEXT PRIMARY KEY,\n        timestamp TEXT NOT NULL,\n        actor_type TEXT NOT NULL CHECK (actor_type IN (\n            'agent', 'user_session', 'system', 'scheduler'\n        )),\n        actor_id TEXT,\n        action TEXT NOT NULL,\n        resource_type TEXT NOT NULL,\n        resource_id TEXT,\n        result TEXT NOT NULL CHECK (result IN ('success', 'denied', 'failed')),\n        detail_hash TEXT,\n        detail_summary TEXT,\n        ip_or_host TEXT\n    )"
+          },
+          {
+            "type": "table",
+            "name": "models",
+            "sql": "CREATE TABLE models (\n        model_id TEXT PRIMARY KEY,\n        provider_id TEXT NOT NULL,\n        model_name TEXT NOT NULL,\n        context_window INTEGER,\n        max_output_tokens INTEGER,\n        capability_tags TEXT NOT NULL DEFAULT '[]',\n        default_parameters TEXT NOT NULL DEFAULT '{}',\n        enabled INTEGER NOT NULL DEFAULT 1,\n        created_at TEXT NOT NULL,\n        updated_at TEXT NOT NULL,\n        FOREIGN KEY (provider_id) REFERENCES providers(provider_id) ON DELETE RESTRICT\n    )"
+          },
+          {
+            "type": "table",
+            "name": "providers",
+            "sql": "CREATE TABLE providers (\n        provider_id TEXT PRIMARY KEY,\n        name TEXT NOT NULL UNIQUE,\n        protocol TEXT NOT NULL,\n        base_url TEXT NOT NULL,\n        timeout INTEGER NOT NULL,\n        retry_limit INTEGER NOT NULL,\n        enabled INTEGER NOT NULL DEFAULT 1,\n        credential_status TEXT NOT NULL DEFAULT 'not_configured'\n            CHECK (credential_status IN ('not_configured', 'unavailable', 'disabled')),\n        default_model_id TEXT,\n        created_at TEXT NOT NULL,\n        updated_at TEXT NOT NULL\n    )"
+          },
+          {
+            "type": "table",
+            "name": "run_steps",
+            "sql": "CREATE TABLE run_steps (\n        step_id TEXT PRIMARY KEY,\n        run_id TEXT NOT NULL,\n        parent_step_id TEXT,\n        step_order INTEGER NOT NULL,\n        step_type TEXT NOT NULL CHECK (step_type IN (\n            'model_call', 'tool_call', 'knowledge_retrieval',\n            'approval', 'system', 'error'\n        )),\n        tool_id TEXT,\n        kb_document_id TEXT,\n        kb_chunk_id TEXT,\n        workflow_node_id TEXT,\n        status TEXT NOT NULL CHECK (status IN (\n            'pending', 'running', 'succeeded', 'failed', 'denied', 'canceled'\n        )),\n        input_hash TEXT,\n        input_summary TEXT,\n        output_summary TEXT,\n        error_category TEXT,\n        error_message TEXT,\n        started_at TEXT,\n        finished_at TEXT,\n        duration_ms INTEGER,\n        created_at TEXT NOT NULL,\n        updated_at TEXT NOT NULL,\n        FOREIGN KEY (run_id) REFERENCES agent_runs(run_id) ON DELETE CASCADE,\n        FOREIGN KEY (parent_step_id) REFERENCES run_steps(step_id) ON DELETE SET NULL\n    )"
+          },
+          {
+            "type": "table",
+            "name": "schema_version",
+            "sql": "CREATE TABLE schema_version (\n                version INTEGER PRIMARY KEY,\n                applied_at TEXT NOT NULL\n            )"
+          }
+        ],
+        "tables": [
+          {
+            "name": "agent_permissions",
+            "sql": "CREATE TABLE agent_permissions (\n        permission_id TEXT PRIMARY KEY,\n        agent_id TEXT NOT NULL,\n        resource_type TEXT NOT NULL\n            CHECK (resource_type IN (\n                'provider', 'model', 'mcp_tool', 'knowledge_base',\n                'web_search', 'web_fetch', 'code_repo'\n            )),\n        resource_id TEXT NOT NULL,\n        permission_mode TEXT NOT NULL CHECK (permission_mode IN ('allow', 'deny')),\n        constraints TEXT NOT NULL DEFAULT '{}',\n        created_at TEXT NOT NULL,\n        updated_at TEXT NOT NULL,\n        FOREIGN KEY (agent_id) REFERENCES agents(agent_id) ON DELETE CASCADE,\n        UNIQUE (agent_id, resource_type, resource_id)\n    )",
+            "columns": [
+              {
+                "cid": 0,
+                "name": "permission_id",
+                "type": "TEXT",
+                "notnull": 0,
+                "default_value": null,
+                "primary_key": 1
+              },
+              {
+                "cid": 1,
+                "name": "agent_id",
+                "type": "TEXT",
+                "notnull": 1,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 2,
+                "name": "resource_type",
+                "type": "TEXT",
+                "notnull": 1,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 3,
+                "name": "resource_id",
+                "type": "TEXT",
+                "notnull": 1,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 4,
+                "name": "permission_mode",
+                "type": "TEXT",
+                "notnull": 1,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 5,
+                "name": "constraints",
+                "type": "TEXT",
+                "notnull": 1,
+                "default_value": "'{}'",
+                "primary_key": 0
+              },
+              {
+                "cid": 6,
+                "name": "created_at",
+                "type": "TEXT",
+                "notnull": 1,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 7,
+                "name": "updated_at",
+                "type": "TEXT",
+                "notnull": 1,
+                "default_value": null,
+                "primary_key": 0
+              }
+            ],
+            "record_count": 0,
+            "indexes": [
+              {
+                "name": "idx_perm_mode",
+                "unique": false,
+                "origin": "c",
+                "partial": false
+              },
+              {
+                "name": "idx_perm_agent_resource",
+                "unique": false,
+                "origin": "c",
+                "partial": false
+              },
+              {
+                "name": "sqlite_autoindex_agent_permissions_2",
+                "unique": true,
+                "origin": "u",
+                "partial": false
+              },
+              {
+                "name": "sqlite_autoindex_agent_permissions_1",
+                "unique": true,
+                "origin": "pk",
+                "partial": false
+              }
+            ]
+          },
+          {
+            "name": "agent_runs",
+            "sql": "CREATE TABLE agent_runs (\n        run_id TEXT PRIMARY KEY,\n        agent_id TEXT NOT NULL,\n        parent_run_id TEXT,\n        model_id TEXT,\n        model_name_snapshot TEXT,\n        provider_id_snapshot TEXT,\n        provider_name_snapshot TEXT,\n        status TEXT NOT NULL CHECK (status IN (\n            'pending', 'running', 'waiting_approval', 'succeeded',\n            'failed', 'denied', 'canceled'\n        )),\n        trigger_type TEXT NOT NULL DEFAULT 'manual'\n            CHECK (trigger_type IN ('manual', 'agent')),\n        steps_used INTEGER NOT NULL DEFAULT 0,\n        model_calls_used INTEGER NOT NULL DEFAULT 0,\n        started_at TEXT,\n        finished_at TEXT,\n        error_category TEXT,\n        error_message TEXT,\n        input_summary TEXT,\n        output_summary TEXT,\n        created_at TEXT NOT NULL,\n        FOREIGN KEY (agent_id) REFERENCES agents(agent_id) ON DELETE RESTRICT,\n        FOREIGN KEY (parent_run_id) REFERENCES agent_runs(run_id) ON DELETE SET NULL,\n        FOREIGN KEY (model_id) REFERENCES models(model_id) ON DELETE SET NULL\n    )",
+            "columns": [
+              {
+                "cid": 0,
+                "name": "run_id",
+                "type": "TEXT",
+                "notnull": 0,
+                "default_value": null,
+                "primary_key": 1
+              },
+              {
+                "cid": 1,
+                "name": "agent_id",
+                "type": "TEXT",
+                "notnull": 1,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 2,
+                "name": "parent_run_id",
+                "type": "TEXT",
+                "notnull": 0,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 3,
+                "name": "model_id",
+                "type": "TEXT",
+                "notnull": 0,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 4,
+                "name": "model_name_snapshot",
+                "type": "TEXT",
+                "notnull": 0,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 5,
+                "name": "provider_id_snapshot",
+                "type": "TEXT",
+                "notnull": 0,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 6,
+                "name": "provider_name_snapshot",
+                "type": "TEXT",
+                "notnull": 0,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 7,
+                "name": "status",
+                "type": "TEXT",
+                "notnull": 1,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 8,
+                "name": "trigger_type",
+                "type": "TEXT",
+                "notnull": 1,
+                "default_value": "'manual'",
+                "primary_key": 0
+              },
+              {
+                "cid": 9,
+                "name": "steps_used",
+                "type": "INTEGER",
+                "notnull": 1,
+                "default_value": "0",
+                "primary_key": 0
+              },
+              {
+                "cid": 10,
+                "name": "model_calls_used",
+                "type": "INTEGER",
+                "notnull": 1,
+                "default_value": "0",
+                "primary_key": 0
+              },
+              {
+                "cid": 11,
+                "name": "started_at",
+                "type": "TEXT",
+                "notnull": 0,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 12,
+                "name": "finished_at",
+                "type": "TEXT",
+                "notnull": 0,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 13,
+                "name": "error_category",
+                "type": "TEXT",
+                "notnull": 0,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 14,
+                "name": "error_message",
+                "type": "TEXT",
+                "notnull": 0,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 15,
+                "name": "input_summary",
+                "type": "TEXT",
+                "notnull": 0,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 16,
+                "name": "output_summary",
+                "type": "TEXT",
+                "notnull": 0,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 17,
+                "name": "created_at",
+                "type": "TEXT",
+                "notnull": 1,
+                "default_value": null,
+                "primary_key": 0
+              }
+            ],
+            "record_count": 0,
+            "indexes": [
+              {
+                "name": "idx_runs_parent",
+                "unique": false,
+                "origin": "c",
+                "partial": false
+              },
+              {
+                "name": "idx_runs_agent_status",
+                "unique": false,
+                "origin": "c",
+                "partial": false
+              },
+              {
+                "name": "sqlite_autoindex_agent_runs_1",
+                "unique": true,
+                "origin": "pk",
+                "partial": false
+              }
+            ]
+          },
+          {
+            "name": "agents",
+            "sql": "CREATE TABLE agents (\n        agent_id TEXT PRIMARY KEY,\n        name TEXT NOT NULL UNIQUE,\n        description TEXT,\n        system_prompt TEXT NOT NULL,\n        model_id TEXT,\n        agent_type TEXT NOT NULL,\n        max_steps INTEGER NOT NULL,\n        max_runtime_seconds INTEGER NOT NULL,\n        max_model_calls INTEGER NOT NULL,\n        max_context_tokens INTEGER NOT NULL,\n        max_concurrency INTEGER NOT NULL DEFAULT 1,\n        enabled INTEGER NOT NULL DEFAULT 1,\n        created_at TEXT NOT NULL,\n        updated_at TEXT NOT NULL,\n        FOREIGN KEY (model_id) REFERENCES models(model_id) ON DELETE SET NULL\n    )",
+            "columns": [
+              {
+                "cid": 0,
+                "name": "agent_id",
+                "type": "TEXT",
+                "notnull": 0,
+                "default_value": null,
+                "primary_key": 1
+              },
+              {
+                "cid": 1,
+                "name": "name",
+                "type": "TEXT",
+                "notnull": 1,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 2,
+                "name": "description",
+                "type": "TEXT",
+                "notnull": 0,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 3,
+                "name": "system_prompt",
+                "type": "TEXT",
+                "notnull": 1,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 4,
+                "name": "model_id",
+                "type": "TEXT",
+                "notnull": 0,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 5,
+                "name": "agent_type",
+                "type": "TEXT",
+                "notnull": 1,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 6,
+                "name": "max_steps",
+                "type": "INTEGER",
+                "notnull": 1,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 7,
+                "name": "max_runtime_seconds",
+                "type": "INTEGER",
+                "notnull": 1,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 8,
+                "name": "max_model_calls",
+                "type": "INTEGER",
+                "notnull": 1,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 9,
+                "name": "max_context_tokens",
+                "type": "INTEGER",
+                "notnull": 1,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 10,
+                "name": "max_concurrency",
+                "type": "INTEGER",
+                "notnull": 1,
+                "default_value": "1",
+                "primary_key": 0
+              },
+              {
+                "cid": 11,
+                "name": "enabled",
+                "type": "INTEGER",
+                "notnull": 1,
+                "default_value": "1",
+                "primary_key": 0
+              },
+              {
+                "cid": 12,
+                "name": "created_at",
+                "type": "TEXT",
+                "notnull": 1,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 13,
+                "name": "updated_at",
+                "type": "TEXT",
+                "notnull": 1,
+                "default_value": null,
+                "primary_key": 0
+              }
+            ],
+            "record_count": 0,
+            "indexes": [
+              {
+                "name": "idx_agents_enabled",
+                "unique": false,
+                "origin": "c",
+                "partial": false
+              },
+              {
+                "name": "idx_agents_model",
+                "unique": false,
+                "origin": "c",
+                "partial": false
+              },
+              {
+                "name": "idx_agents_type",
+                "unique": false,
+                "origin": "c",
+                "partial": false
+              },
+              {
+                "name": "sqlite_autoindex_agents_2",
+                "unique": true,
+                "origin": "u",
+                "partial": false
+              },
+              {
+                "name": "sqlite_autoindex_agents_1",
+                "unique": true,
+                "origin": "pk",
+                "partial": false
+              }
+            ]
+          },
+          {
+            "name": "audit_logs",
+            "sql": "CREATE TABLE audit_logs (\n        audit_id TEXT PRIMARY KEY,\n        timestamp TEXT NOT NULL,\n        actor_type TEXT NOT NULL CHECK (actor_type IN (\n            'agent', 'user_session', 'system', 'scheduler'\n        )),\n        actor_id TEXT,\n        action TEXT NOT NULL,\n        resource_type TEXT NOT NULL,\n        resource_id TEXT,\n        result TEXT NOT NULL CHECK (result IN ('success', 'denied', 'failed')),\n        detail_hash TEXT,\n        detail_summary TEXT,\n        ip_or_host TEXT\n    )",
+            "columns": [
+              {
+                "cid": 0,
+                "name": "audit_id",
+                "type": "TEXT",
+                "notnull": 0,
+                "default_value": null,
+                "primary_key": 1
+              },
+              {
+                "cid": 1,
+                "name": "timestamp",
+                "type": "TEXT",
+                "notnull": 1,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 2,
+                "name": "actor_type",
+                "type": "TEXT",
+                "notnull": 1,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 3,
+                "name": "actor_id",
+                "type": "TEXT",
+                "notnull": 0,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 4,
+                "name": "action",
+                "type": "TEXT",
+                "notnull": 1,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 5,
+                "name": "resource_type",
+                "type": "TEXT",
+                "notnull": 1,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 6,
+                "name": "resource_id",
+                "type": "TEXT",
+                "notnull": 0,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 7,
+                "name": "result",
+                "type": "TEXT",
+                "notnull": 1,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 8,
+                "name": "detail_hash",
+                "type": "TEXT",
+                "notnull": 0,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 9,
+                "name": "detail_summary",
+                "type": "TEXT",
+                "notnull": 0,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 10,
+                "name": "ip_or_host",
+                "type": "TEXT",
+                "notnull": 0,
+                "default_value": null,
+                "primary_key": 0
+              }
+            ],
+            "record_count": 0,
+            "indexes": [
+              {
+                "name": "idx_audit_result",
+                "unique": false,
+                "origin": "c",
+                "partial": false
+              },
+              {
+                "name": "idx_audit_resource",
+                "unique": false,
+                "origin": "c",
+                "partial": false
+              },
+              {
+                "name": "idx_audit_actor",
+                "unique": false,
+                "origin": "c",
+                "partial": false
+              },
+              {
+                "name": "idx_audit_ts_action",
+                "unique": false,
+                "origin": "c",
+                "partial": false
+              },
+              {
+                "name": "sqlite_autoindex_audit_logs_1",
+                "unique": true,
+                "origin": "pk",
+                "partial": false
+              }
+            ]
+          },
+          {
+            "name": "models",
+            "sql": "CREATE TABLE models (\n        model_id TEXT PRIMARY KEY,\n        provider_id TEXT NOT NULL,\n        model_name TEXT NOT NULL,\n        context_window INTEGER,\n        max_output_tokens INTEGER,\n        capability_tags TEXT NOT NULL DEFAULT '[]',\n        default_parameters TEXT NOT NULL DEFAULT '{}',\n        enabled INTEGER NOT NULL DEFAULT 1,\n        created_at TEXT NOT NULL,\n        updated_at TEXT NOT NULL,\n        FOREIGN KEY (provider_id) REFERENCES providers(provider_id) ON DELETE RESTRICT\n    )",
+            "columns": [
+              {
+                "cid": 0,
+                "name": "model_id",
+                "type": "TEXT",
+                "notnull": 0,
+                "default_value": null,
+                "primary_key": 1
+              },
+              {
+                "cid": 1,
+                "name": "provider_id",
+                "type": "TEXT",
+                "notnull": 1,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 2,
+                "name": "model_name",
+                "type": "TEXT",
+                "notnull": 1,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 3,
+                "name": "context_window",
+                "type": "INTEGER",
+                "notnull": 0,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 4,
+                "name": "max_output_tokens",
+                "type": "INTEGER",
+                "notnull": 0,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 5,
+                "name": "capability_tags",
+                "type": "TEXT",
+                "notnull": 1,
+                "default_value": "'[]'",
+                "primary_key": 0
+              },
+              {
+                "cid": 6,
+                "name": "default_parameters",
+                "type": "TEXT",
+                "notnull": 1,
+                "default_value": "'{}'",
+                "primary_key": 0
+              },
+              {
+                "cid": 7,
+                "name": "enabled",
+                "type": "INTEGER",
+                "notnull": 1,
+                "default_value": "1",
+                "primary_key": 0
+              },
+              {
+                "cid": 8,
+                "name": "created_at",
+                "type": "TEXT",
+                "notnull": 1,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 9,
+                "name": "updated_at",
+                "type": "TEXT",
+                "notnull": 1,
+                "default_value": null,
+                "primary_key": 0
+              }
+            ],
+            "record_count": 0,
+            "indexes": [
+              {
+                "name": "idx_models_name",
+                "unique": false,
+                "origin": "c",
+                "partial": false
+              },
+              {
+                "name": "idx_models_provider",
+                "unique": false,
+                "origin": "c",
+                "partial": false
+              },
+              {
+                "name": "sqlite_autoindex_models_1",
+                "unique": true,
+                "origin": "pk",
+                "partial": false
+              }
+            ]
+          },
+          {
+            "name": "providers",
+            "sql": "CREATE TABLE providers (\n        provider_id TEXT PRIMARY KEY,\n        name TEXT NOT NULL UNIQUE,\n        protocol TEXT NOT NULL,\n        base_url TEXT NOT NULL,\n        timeout INTEGER NOT NULL,\n        retry_limit INTEGER NOT NULL,\n        enabled INTEGER NOT NULL DEFAULT 1,\n        credential_status TEXT NOT NULL DEFAULT 'not_configured'\n            CHECK (credential_status IN ('not_configured', 'unavailable', 'disabled')),\n        default_model_id TEXT,\n        created_at TEXT NOT NULL,\n        updated_at TEXT NOT NULL\n    )",
+            "columns": [
+              {
+                "cid": 0,
+                "name": "provider_id",
+                "type": "TEXT",
+                "notnull": 0,
+                "default_value": null,
+                "primary_key": 1
+              },
+              {
+                "cid": 1,
+                "name": "name",
+                "type": "TEXT",
+                "notnull": 1,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 2,
+                "name": "protocol",
+                "type": "TEXT",
+                "notnull": 1,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 3,
+                "name": "base_url",
+                "type": "TEXT",
+                "notnull": 1,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 4,
+                "name": "timeout",
+                "type": "INTEGER",
+                "notnull": 1,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 5,
+                "name": "retry_limit",
+                "type": "INTEGER",
+                "notnull": 1,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 6,
+                "name": "enabled",
+                "type": "INTEGER",
+                "notnull": 1,
+                "default_value": "1",
+                "primary_key": 0
+              },
+              {
+                "cid": 7,
+                "name": "credential_status",
+                "type": "TEXT",
+                "notnull": 1,
+                "default_value": "'not_configured'",
+                "primary_key": 0
+              },
+              {
+                "cid": 8,
+                "name": "default_model_id",
+                "type": "TEXT",
+                "notnull": 0,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 9,
+                "name": "created_at",
+                "type": "TEXT",
+                "notnull": 1,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 10,
+                "name": "updated_at",
+                "type": "TEXT",
+                "notnull": 1,
+                "default_value": null,
+                "primary_key": 0
+              }
+            ],
+            "record_count": 0,
+            "indexes": [
+              {
+                "name": "idx_providers_protocol",
+                "unique": false,
+                "origin": "c",
+                "partial": false
+              },
+              {
+                "name": "idx_providers_enabled",
+                "unique": false,
+                "origin": "c",
+                "partial": false
+              },
+              {
+                "name": "sqlite_autoindex_providers_2",
+                "unique": true,
+                "origin": "u",
+                "partial": false
+              },
+              {
+                "name": "sqlite_autoindex_providers_1",
+                "unique": true,
+                "origin": "pk",
+                "partial": false
+              }
+            ]
+          },
+          {
+            "name": "run_steps",
+            "sql": "CREATE TABLE run_steps (\n        step_id TEXT PRIMARY KEY,\n        run_id TEXT NOT NULL,\n        parent_step_id TEXT,\n        step_order INTEGER NOT NULL,\n        step_type TEXT NOT NULL CHECK (step_type IN (\n            'model_call', 'tool_call', 'knowledge_retrieval',\n            'approval', 'system', 'error'\n        )),\n        tool_id TEXT,\n        kb_document_id TEXT,\n        kb_chunk_id TEXT,\n        workflow_node_id TEXT,\n        status TEXT NOT NULL CHECK (status IN (\n            'pending', 'running', 'succeeded', 'failed', 'denied', 'canceled'\n        )),\n        input_hash TEXT,\n        input_summary TEXT,\n        output_summary TEXT,\n        error_category TEXT,\n        error_message TEXT,\n        started_at TEXT,\n        finished_at TEXT,\n        duration_ms INTEGER,\n        created_at TEXT NOT NULL,\n        updated_at TEXT NOT NULL,\n        FOREIGN KEY (run_id) REFERENCES agent_runs(run_id) ON DELETE CASCADE,\n        FOREIGN KEY (parent_step_id) REFERENCES run_steps(step_id) ON DELETE SET NULL\n    )",
+            "columns": [
+              {
+                "cid": 0,
+                "name": "step_id",
+                "type": "TEXT",
+                "notnull": 0,
+                "default_value": null,
+                "primary_key": 1
+              },
+              {
+                "cid": 1,
+                "name": "run_id",
+                "type": "TEXT",
+                "notnull": 1,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 2,
+                "name": "parent_step_id",
+                "type": "TEXT",
+                "notnull": 0,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 3,
+                "name": "step_order",
+                "type": "INTEGER",
+                "notnull": 1,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 4,
+                "name": "step_type",
+                "type": "TEXT",
+                "notnull": 1,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 5,
+                "name": "tool_id",
+                "type": "TEXT",
+                "notnull": 0,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 6,
+                "name": "kb_document_id",
+                "type": "TEXT",
+                "notnull": 0,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 7,
+                "name": "kb_chunk_id",
+                "type": "TEXT",
+                "notnull": 0,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 8,
+                "name": "workflow_node_id",
+                "type": "TEXT",
+                "notnull": 0,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 9,
+                "name": "status",
+                "type": "TEXT",
+                "notnull": 1,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 10,
+                "name": "input_hash",
+                "type": "TEXT",
+                "notnull": 0,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 11,
+                "name": "input_summary",
+                "type": "TEXT",
+                "notnull": 0,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 12,
+                "name": "output_summary",
+                "type": "TEXT",
+                "notnull": 0,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 13,
+                "name": "error_category",
+                "type": "TEXT",
+                "notnull": 0,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 14,
+                "name": "error_message",
+                "type": "TEXT",
+                "notnull": 0,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 15,
+                "name": "started_at",
+                "type": "TEXT",
+                "notnull": 0,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 16,
+                "name": "finished_at",
+                "type": "TEXT",
+                "notnull": 0,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 17,
+                "name": "duration_ms",
+                "type": "INTEGER",
+                "notnull": 0,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 18,
+                "name": "created_at",
+                "type": "TEXT",
+                "notnull": 1,
+                "default_value": null,
+                "primary_key": 0
+              },
+              {
+                "cid": 19,
+                "name": "updated_at",
+                "type": "TEXT",
+                "notnull": 1,
+                "default_value": null,
+                "primary_key": 0
+              }
+            ],
+            "record_count": 0,
+            "indexes": [
+              {
+                "name": "idx_steps_status",
+                "unique": false,
+                "origin": "c",
+                "partial": false
+              },
+              {
+                "name": "idx_steps_run_order",
+                "unique": false,
+                "origin": "c",
+                "partial": false
+              },
+              {
+                "name": "sqlite_autoindex_run_steps_1",
+                "unique": true,
+                "origin": "pk",
+                "partial": false
+              }
+            ]
+          },
+          {
+            "name": "schema_version",
+            "sql": "CREATE TABLE schema_version (\n                version INTEGER PRIMARY KEY,\n                applied_at TEXT NOT NULL\n            )",
+            "columns": [
+              {
+                "cid": 0,
+                "name": "version",
+                "type": "INTEGER",
+                "notnull": 0,
+                "default_value": null,
+                "primary_key": 1
+              },
+              {
+                "cid": 1,
+                "name": "applied_at",
+                "type": "TEXT",
+                "notnull": 1,
+                "default_value": null,
+                "primary_key": 0
+              }
+            ],
+            "record_count": 1,
+            "indexes": []
+          }
+        ],
+        "table_count": 8,
+        "record_counts": {
+          "agent_permissions": 0,
+          "agent_runs": 0,
+          "agents": 0,
+          "audit_logs": 0,
+          "models": 0,
+          "providers": 0,
+          "run_steps": 0,
+          "schema_version": 1
+        },
+        "integrity_check": [
+          "ok"
+        ],
+        "integrity_ok": true,
+        "foreign_key_check": [],
+        "foreign_key_violation_count": 0
+      },
+      "baseline_diff": {
+        "source_path": "/home/user/personal-cloud/data/sqlite/ai_center.db",
+        "changed_fields": [],
+        "structure_changed": false,
+        "sidecar_changes": {
+          "-shm": {
+            "before": {
+              "relative_path": "ai_center.db-shm",
+              "name": "ai_center.db-shm",
+              "type": "file",
+              "size": 32768,
+              "mode": "0o600",
+              "uid": 1234,
+              "gid": 1234,
+              "mtime_ns": 1798182913501010000,
+              "mtime": "2026-12-25T15:15:13+08:00",
+              "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+            },
+            "after": {
+              "relative_path": "ai_center.db-shm",
+              "name": "ai_center.db-shm",
+              "type": "file",
+              "size": 32768,
+              "mode": "0o600",
+              "uid": 1234,
+              "gid": 1234,
+              "mtime_ns": 1798196885215876000,
+              "mtime": "2026-12-25T19:08:05+08:00",
+              "sha256": "fd4c9fda9cd3f9ae7c962b0ddf37232294d55580e1aa165aa06129b8549389eb"
+            }
+          }
+        },
+        "content_changed": false,
+        "metadata_changed": true
+      }
+    }
+  ],
+  "file_archives": [
+    {
+      "label": "uploads-files",
+      "source_directory": "/home/user/personal-cloud/data/uploads/files",
+      "archive_path": "/home/user/personal-cloud/backups/phase0a-20261225-190804/files/uploads-files.tar",
+      "archive_size": 10240,
+      "archive_sha256": "0285553cc9b48f6f0cf1f26e3a43f0ff87ed68d8bea72664d22dbfe75735e6cf",
+      "directory_count": 3,
+      "file_count": 0,
+      "total_file_size": 0,
+      "symlink_count": 0,
+      "verification": {
+        "archive_path": "/home/user/personal-cloud/backups/phase0a-20261225-190804/files/uploads-files.tar",
+        "readable": true,
+        "members": [
+          {
+            "name": "data/uploads/files",
+            "type": "directory",
+            "size": 0,
+            "mode": "0o700",
+            "mtime_seconds": 1798179970,
+            "uid": 1234,
+            "gid": 1234,
+            "linkname": "",
+            "sha256": null
+          },
+          {
+            "name": "data/uploads/files/2026-12",
+            "type": "directory",
+            "size": 0,
+            "mode": "0o700",
+            "mtime_seconds": 1798092603,
+            "uid": 1234,
+            "gid": 1234,
+            "linkname": "",
+            "sha256": null
+          },
+          {
+            "name": "data/uploads/files/tmp",
+            "type": "directory",
+            "size": 0,
+            "mode": "0o700",
+            "mtime_seconds": 1798092602,
+            "uid": 1234,
+            "gid": 1234,
+            "linkname": "",
+            "sha256": null
+          }
+        ],
+        "missing_members": [],
+        "extra_members": [],
+        "hash_mismatches": [],
+        "metadata_mismatches": [
+          {
+            "path": "data/uploads/files",
+            "field": "size",
+            "source": 4096,
+            "archive": 0
+          },
+          {
+            "path": "data/uploads/files/2026-12",
+            "field": "size",
+            "source": 4096,
+            "archive": 0
+          },
+          {
+            "path": "data/uploads/files/tmp",
+            "field": "size",
+            "source": 4096,
+            "archive": 0
+          }
+        ],
+        "symlink_mismatches": [],
+        "errors": [],
+        "member_count": 3,
+        "regular_member_count": 0,
+        "directory_member_count": 3,
+        "symlink_member_count": 0,
+        "regular_uncompressed_bytes": 0,
+        "all_paths_match": true,
+        "all_hashes_match": true,
+        "all_metadata_match": false,
+        "all_symlinks_match": true,
+        "verified": false
+      },
+      "baseline_diff": {
+        "before_count": 3,
+        "after_count": 3,
+        "added": [],
+        "removed": [],
+        "changed": [],
+        "content_changed": false,
+        "metadata_changed": false
+      }
+    },
+    {
+      "label": "documents",
+      "source_directory": "/home/user/personal-cloud/data/documents",
+      "archive_path": "/home/user/personal-cloud/backups/phase0a-20261225-190804/files/documents.tar",
+      "archive_size": 10240,
+      "archive_sha256": "98266bf4eeb493fb7015b35caee48378b4e1264e3ef0f6c6365ac9d9f1c37687",
+      "directory_count": 1,
+      "file_count": 0,
+      "total_file_size": 0,
+      "symlink_count": 0,
+      "verification": {
+        "archive_path": "/home/user/personal-cloud/backups/phase0a-20261225-190804/files/documents.tar",
+        "readable": true,
+        "members": [
+          {
+            "name": "data/documents",
+            "type": "directory",
+            "size": 0,
+            "mode": "0o755",
+            "mtime_seconds": 1798082308,
+            "uid": 1234,
+            "gid": 1234,
+            "linkname": "",
+            "sha256": null
+          }
+        ],
+        "missing_members": [],
+        "extra_members": [],
+        "hash_mismatches": [],
+        "metadata_mismatches": [
+          {
+            "path": "data/documents",
+            "field": "size",
+            "source": 4096,
+            "archive": 0
+          }
+        ],
+        "symlink_mismatches": [],
+        "errors": [],
+        "member_count": 1,
+        "regular_member_count": 0,
+        "directory_member_count": 1,
+        "symlink_member_count": 0,
+        "regular_uncompressed_bytes": 0,
+        "all_paths_match": true,
+        "all_hashes_match": true,
+        "all_metadata_match": false,
+        "all_symlinks_match": true,
+        "verified": false
+      },
+      "baseline_diff": {
+        "before_count": 1,
+        "after_count": 1,
+        "added": [],
+        "removed": [],
+        "changed": [],
+        "content_changed": false,
+        "metadata_changed": false
+      }
+    }
+  ],
+  "inventory_files": {
+    "database_inventory": "/home/user/personal-cloud/backups/phase0a-20261225-190804/inventory/database-inventory.json",
+    "filesystem_inventory": "/home/user/personal-cloud/backups/phase0a-20261225-190804/inventory/filesystem-inventory.json",
+    "verification_results": "/home/user/personal-cloud/backups/phase0a-20261225-190804/inventory/verification-results.json",
+    "baseline_diff": "/home/user/personal-cloud/backups/phase0a-20261225-190804/inventory/baseline-diff.json"
+  },
+  "reports": {
+    "/home/user/personal-cloud/reports/MVP1.3-phase0a-backup-report.md": {
+      "path": "/home/user/personal-cloud/reports/MVP1.3-phase0a-backup-report.md",
+      "sha256": "71b7e7f72e2a58fdacb7e3ee3fa334792966574b18cc23206df1641e74527a5b"
+    },
+    "/home/user/personal-cloud/reports/MVP1.3-phase0a-verification-report.md": {
+      "path": "/home/user/personal-cloud/reports/MVP1.3-phase0a-verification-report.md",
+      "sha256": "dee5ff207e17b7cd79670e83fe64c7d9a959a5c7150f28aaf901bfa3eacd00ce"
+    },
+    "/home/user/personal-cloud/reports/MVP1.3-phase0a-baseline-diff-report.md": {
+      "path": "/home/user/personal-cloud/reports/MVP1.3-phase0a-baseline-diff-report.md",
+      "sha256": "29e6452187ea372a5dd01b41dd881ec52fbfc1229ef1549f3b91838146dffeb5"
+    }
+  },
+  "backup_tools": [
+    {
+      "name": "Python sqlite3.Connection.backup()",
+      "python_version": "3.12.11",
+      "sqlite_version": "3.49.1",
+      "method": "read-only source URI; online backup API; no WAL checkpoint; no journal_mode change"
+    },
+    {
+      "name": "Python tarfile",
+      "format": "PAX",
+      "method": "preserve relative paths/metadata; do not follow symlinks; record symlink targets only"
+    }
+  ],
+  "verification_summary": {
+    "database_checks_passed": true,
+    "archive_checks_passed": true,
+    "original_business_content_unchanged": true,
+    "strict_original_metadata_unchanged": false,
+    "source_sqlite_sidecar_mtime_changed": true,
+    "sha256sums_external_check": {
+      "passed": true,
+      "returncode": 0,
+      "evidence": "/home/user/personal-cloud/backups/phase0a-20261225-190804/inventory/sha256sum-final-verification.json"
+    }
+  },
+  "exceptions": [
+    {
+      "stage": "file-archive-verification",
+      "label": "uploads-files",
+      "errors": [],
+      "hash_mismatches": [],
+      "missing": [],
+      "extra": []
+    },
+    {
+      "stage": "file-archive-verification",
+      "label": "documents",
+      "errors": [],
+      "hash_mismatches": [],
+      "missing": [],
+      "extra": []
+    }
+  ],
+  "skipped_items": [],
+  "overall_status": "PARTIAL",
+  "finalization_completed_at": "2026-12-25T19:10:50+08:00",
+  "corrections": [
+    {
+      "stage": "archive-verification",
+      "issue": "tar directory size compared with filesystem directory size",
+      "resolution": "directory size excluded from content comparison; corrected results recorded"
+    },
+    {
+      "stage": "sha256sums",
+      "issue": "report relative paths initially missing ../../",
+      "resolution": "final SHA256SUMS uses paths relative to backup directory, including ../../reports/..."
+    }
+  ],
+  "initial_attempt_evidence": "/home/user/personal-cloud/backups/phase0a-20261225-190804/inventory/initial-attempt-20261225-190804",
+  "aborted_precreation_directory": "/home/user/personal-cloud/backups/phase0a-20261225-190452"
+}
